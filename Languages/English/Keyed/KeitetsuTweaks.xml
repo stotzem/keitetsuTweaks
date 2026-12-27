@@ -23,7 +23,7 @@
     <KeitetsuTweaks_Section_Research>Research</KeitetsuTweaks_Section_Research>
     <KeitetsuTweaks_Section_Research_Desc>A tech level that grows with your research.</KeitetsuTweaks_Section_Research_Desc>
     <KeitetsuTweaks_Section_Colonists>Colonists</KeitetsuTweaks_Section_Colonists>
-    <KeitetsuTweaks_Section_Colonists_Desc>Mood penalties, needs, relations, mental breaks, prisoners and stonecutting.</KeitetsuTweaks_Section_Colonists_Desc>
+    <KeitetsuTweaks_Section_Colonists_Desc>Mood penalties, needs, relations, romance, mental breaks, prisoners and stonecutting.</KeitetsuTweaks_Section_Colonists_Desc>
     <KeitetsuTweaks_Section_Apparel>Apparel</KeitetsuTweaks_Section_Apparel>
     <KeitetsuTweaks_Section_Apparel_Desc>Which hair and headgear show up, and what can be worn together.</KeitetsuTweaks_Section_Apparel_Desc>
     <KeitetsuTweaks_Section_PlantsAndTrees>Plants and trees</KeitetsuTweaks_Section_PlantsAndTrees>
@@ -146,6 +146,12 @@
     <KeitetsuTweaks_artistsAreProductionSpecialists_Desc>An artistic skill of 6 also qualifies for the production specialist role.</KeitetsuTweaks_artistsAreProductionSpecialists_Desc>
     <KeitetsuTweaks_dontGenerateRelations>No random relations</KeitetsuTweaks_dontGenerateRelations>
     <KeitetsuTweaks_dontGenerateRelations_Desc>New pawns no longer get random family members or other relations among existing pawns. Relations from other sources, such as births, are unaffected.</KeitetsuTweaks_dontGenerateRelations_Desc>
+    <KeitetsuTweaks_considerateRomance>Considerate romance</KeitetsuTweaks_considerateRomance>
+    <KeitetsuTweaks_considerateRomance_Desc>Colonists no longer try to romance others on their own if either of the two is happy with their partner (opinion of 25 or more), if they were rebuffed by anyone within the last 10 days, or if the other person is having a mental break. Pawns whose ideoligion allows another partner stay open to it. You can still order romance attempts.</KeitetsuTweaks_considerateRomance_Desc>
+    <KeitetsuTweaks_orientationMatters>Orientation matters in relationships</KeitetsuTweaks_orientationMatters>
+    <KeitetsuTweaks_orientationMatters_Desc>If a partner's gender does not match a pawn's orientation, the pawn breaks up twice as often, never proposes and turns down every marriage proposal. Such couples are rare unless other mods create them.</KeitetsuTweaks_orientationMatters_Desc>
+    <KeitetsuTweaks_coldPsychopaths>Cold psychopaths</KeitetsuTweaks_coldPsychopaths>
+    <KeitetsuTweaks_coldPsychopaths_Desc>Psychopaths are left cold by their love life (rebuffs, breakups, affairs, but also honeymoons) and by the death of relatives, partners, friends, rivals and bonded animals. This applies to their mood and to their opinion of others.</KeitetsuTweaks_coldPsychopaths_Desc>
     <KeitetsuTweaks_dontPackFood>Don't pack food</KeitetsuTweaks_dontPackFood>
     <KeitetsuTweaks_dontPackFood_Desc>Colonists no longer stuff meals into their inventory to carry around.</KeitetsuTweaks_dontPackFood_Desc>
     <KeitetsuTweaks_insultingSpreeNerf>Milder insulting sprees</KeitetsuTweaks_insultingSpreeNerf>

@@ -23,7 +23,7 @@
     <KeitetsuTweaks_Section_Research>Forschung</KeitetsuTweaks_Section_Research>
     <KeitetsuTweaks_Section_Research_Desc>Eine Technologiestufe, die mit deiner Forschung wächst.</KeitetsuTweaks_Section_Research_Desc>
     <KeitetsuTweaks_Section_Colonists>Kolonisten</KeitetsuTweaks_Section_Colonists>
-    <KeitetsuTweaks_Section_Colonists_Desc>Stimmungsmali, Bedürfnisse, Verwandtschaft, Zusammenbrüche, Gefangene und Steinbearbeitung.</KeitetsuTweaks_Section_Colonists_Desc>
+    <KeitetsuTweaks_Section_Colonists_Desc>Stimmungsmali, Bedürfnisse, Verwandtschaft, Liebesleben, Zusammenbrüche, Gefangene und Steinbearbeitung.</KeitetsuTweaks_Section_Colonists_Desc>
     <KeitetsuTweaks_Section_Apparel>Kleidung</KeitetsuTweaks_Section_Apparel>
     <KeitetsuTweaks_Section_Apparel_Desc>Welche Haare und Kopfbedeckungen zu sehen sind und was sich zusammen tragen lässt.</KeitetsuTweaks_Section_Apparel_Desc>
     <KeitetsuTweaks_Section_PlantsAndTrees>Pflanzen und Bäume</KeitetsuTweaks_Section_PlantsAndTrees>
@@ -146,6 +146,12 @@
     <KeitetsuTweaks_artistsAreProductionSpecialists_Desc>Auch eine Kunst-Fertigkeit von 6 qualifiziert für die Rolle des Produktionsspezialisten.</KeitetsuTweaks_artistsAreProductionSpecialists_Desc>
     <KeitetsuTweaks_dontGenerateRelations>Keine zufällige Verwandtschaft</KeitetsuTweaks_dontGenerateRelations>
     <KeitetsuTweaks_dontGenerateRelations_Desc>Neue Personen bekommen keine zufälligen Verwandten oder anderen Beziehungen mehr zu bestehenden Personen. Beziehungen aus anderen Quellen, etwa durch Geburten, bleiben unberührt.</KeitetsuTweaks_dontGenerateRelations_Desc>
+    <KeitetsuTweaks_considerateRomance>Rücksichtsvolles Umwerben</KeitetsuTweaks_considerateRomance>
+    <KeitetsuTweaks_considerateRomance_Desc>Kolonisten umwerben von sich aus niemanden mehr, wenn einer der beiden mit seinem Partner glücklich ist (Meinung ab 25), wenn sie in den letzten 10 Tagen von irgendwem abgewiesen wurden oder wenn die andere Person gerade einen Zusammenbruch hat. Wem die eigene Ideologie weitere Partner erlaubt, der bleibt offen dafür. Du kannst Umwerbungsversuche weiterhin anordnen.</KeitetsuTweaks_considerateRomance_Desc>
+    <KeitetsuTweaks_orientationMatters>Orientierung zählt in Beziehungen</KeitetsuTweaks_orientationMatters>
+    <KeitetsuTweaks_orientationMatters_Desc>Passt das Geschlecht des Partners nicht zur Orientierung einer Person, trennt sie sich doppelt so oft, macht nie einen Heiratsantrag und lehnt jeden ab. Solche Paare sind selten, wenn nicht andere Mods sie entstehen lassen.</KeitetsuTweaks_orientationMatters_Desc>
+    <KeitetsuTweaks_coldPsychopaths>Gefühlskalte Psychopathen</KeitetsuTweaks_coldPsychopaths>
+    <KeitetsuTweaks_coldPsychopaths_Desc>Psychopathen lässt ihr Liebesleben kalt (Abfuhren, Trennungen, Affären, aber auch Flitterwochen), ebenso der Tod von Verwandten, Partnern, Freunden, Rivalen und gebundenen Tieren. Das gilt für ihre Stimmung und für ihre Meinung von anderen.</KeitetsuTweaks_coldPsychopaths_Desc>
     <KeitetsuTweaks_dontPackFood>Kein Essen einpacken</KeitetsuTweaks_dontPackFood>
     <KeitetsuTweaks_dontPackFood_Desc>Kolonisten stecken keine Mahlzeiten mehr ins Inventar, um sie mitzunehmen.</KeitetsuTweaks_dontPackFood_Desc>
     <KeitetsuTweaks_insultingSpreeNerf>Mildere Beleidigungstouren</KeitetsuTweaks_insultingSpreeNerf>

@@ -99,6 +99,55 @@
         </operations>
     </Operation>
 
+    <!-- Cold psychopaths: their love life and the death of relatives, friends or bonded animals
+         leave psychopaths cold. Vanilla only covers some deaths. The first step gives every
+         thought a list of nullifying traits, in case it has none yet. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>coldPsychopaths</setting>
+        <operations>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThoughtDef[defName="Affair" or defName="Incestuous" or defName="Disfigured" or defName="OpinionOfMyLover" or
+                    defName="WantToSleepWithSpouseOrLover" or defName="SoldMyLovedOne" or defName="RebuffedMyRomanceAttempt" or
+                    defName="RebuffedMyRomanceAttemptMood" or defName="FailedRomanceAttemptOnMe" or
+                    defName="FailedRomanceAttemptOnMeLowOpinionMood" or defName="BrokeUpWithMe" or defName="BrokeUpWithMeMood" or
+                    defName="CheatedOnMe" or defName="CheatedOnMeMood" or defName="DivorcedMe" or defName="DivorcedMeMood" or
+                    defName="RejectedMyProposal" or defName="RejectedMyProposalMood" or defName="IRejectedTheirProposal" or
+                    defName="HoneymoonPhase" or defName="KilledMyLover" or defName="KilledMyFiance" or defName="KilledMySpouse" or
+                    defName="KilledMyFriend" or defName="KilledMyRival" or defName="KilledMyFather" or defName="KilledMyMother" or
+                    defName="KilledMySon" or defName="KilledMyDaughter" or defName="KilledMyBrother" or defName="KilledMySister" or
+                    defName="KilledMyKin" or defName="KilledMyBondedAnimal" or defName="MyLoverDied" or defName="MyFianceDied" or
+                    defName="MyFianceeDied" or defName="MyHusbandDied" or defName="MyWifeDied" or defName="MyFatherDied" or
+                    defName="MyMotherDied" or defName="MySonDied" or defName="MyDaughterDied" or defName="MyBrotherDied" or
+                    defName="MySisterDied" or defName="MyHalfSiblingDied" or defName="MyGrandparentDied" or
+                    defName="MyGrandchildDied" or defName="MyAuntDied" or defName="MyUncleDied" or defName="MyNieceDied" or
+                    defName="MyNephewDied" or defName="MyCousinDied" or defName="MyKinDied" or defName="PawnWithBadOpinionDied"][not(nullifyingTraits)]</xpath>
+                <value>
+                    <nullifyingTraits />
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>/Defs/ThoughtDef[defName="Affair" or defName="Incestuous" or defName="Disfigured" or defName="OpinionOfMyLover" or
+                    defName="WantToSleepWithSpouseOrLover" or defName="SoldMyLovedOne" or defName="RebuffedMyRomanceAttempt" or
+                    defName="RebuffedMyRomanceAttemptMood" or defName="FailedRomanceAttemptOnMe" or
+                    defName="FailedRomanceAttemptOnMeLowOpinionMood" or defName="BrokeUpWithMe" or defName="BrokeUpWithMeMood" or
+                    defName="CheatedOnMe" or defName="CheatedOnMeMood" or defName="DivorcedMe" or defName="DivorcedMeMood" or
+                    defName="RejectedMyProposal" or defName="RejectedMyProposalMood" or defName="IRejectedTheirProposal" or
+                    defName="HoneymoonPhase" or defName="KilledMyLover" or defName="KilledMyFiance" or defName="KilledMySpouse" or
+                    defName="KilledMyFriend" or defName="KilledMyRival" or defName="KilledMyFather" or defName="KilledMyMother" or
+                    defName="KilledMySon" or defName="KilledMyDaughter" or defName="KilledMyBrother" or defName="KilledMySister" or
+                    defName="KilledMyKin" or defName="KilledMyBondedAnimal" or defName="MyLoverDied" or defName="MyFianceDied" or
+                    defName="MyFianceeDied" or defName="MyHusbandDied" or defName="MyWifeDied" or defName="MyFatherDied" or
+                    defName="MyMotherDied" or defName="MySonDied" or defName="MyDaughterDied" or defName="MyBrotherDied" or
+                    defName="MySisterDied" or defName="MyHalfSiblingDied" or defName="MyGrandparentDied" or
+                    defName="MyGrandchildDied" or defName="MyAuntDied" or defName="MyUncleDied" or defName="MyNieceDied" or
+                    defName="MyNephewDied" or defName="MyCousinDied" or defName="MyKinDied" or defName="PawnWithBadOpinionDied"]/nullifyingTraits[not(li="Psychopath")]</xpath>
+                <value>
+                    <li>Psychopath</li>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
     <!-- Skilled stonecutting: cutting stone blocks trains crafting, and skilled crafters cut
          faster. The new stat works like the vanilla crafting speed stats. -->
     <Operation Class="KeitetsuTweaks.PatchOperationTweak">

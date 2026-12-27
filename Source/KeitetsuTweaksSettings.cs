@@ -84,6 +84,9 @@ namespace KeitetsuTweaks
         public bool dontGenerateRelations;
         [RequiresRestart] public bool insultingSpreeNerf;
         public bool lowerPrisonerExpectations;
+        public bool considerateRomance;
+        public bool orientationMatters;
+        [RequiresRestart] public bool coldPsychopaths;
         [RequiresRestart] public bool skilledStonecutting;
         [RequiresRestart] public bool noBackstoryLimits;
         [RequiresRestart] public bool waitThisIsBetter;

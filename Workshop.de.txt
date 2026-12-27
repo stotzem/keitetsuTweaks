@@ -56,6 +56,12 @@ Deine Technologiestufe wächst mit deiner Forschung, mit einstellbaren Forschung
 Untätige Kolonisten entspannen sich, statt herumzulaufen
 [*][b]Keine zufällige Verwandtschaft[/b]
 Neue Personen bekommen keine zufälligen Verwandten
+[*][b]Rücksichtsvolles Umwerben[/b]
+Keine Umwerbungsversuche von oder bei glücklich vergebenen Kolonisten oder kurz nach einer Abfuhr
+[*][b]Orientierung zählt in Beziehungen[/b]
+Unpassende Paare trennen sich öfter und heiraten nicht
+[*][b]Gefühlskalte Psychopathen[/b]
+Ihr Liebesleben und der Tod von Verwandten oder Freunden lassen Psychopathen kalt
 [*][b]Kein Essen einpacken[/b]
 [*][b]Mildere Beleidigungstouren[/b]
 Schwerer statt leichter Zusammenbruch, seltener und kürzer
@@ -149,6 +155,7 @@ Zusammen mit [i]Schmutz verschwindet mit Regen und Zeit[/i]
 [*]Viele Tweaks sind von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] von FrozenSnowFox inspiriert. Schalte denselben Tweak nicht in beiden Mods ein.
 [*]Viele Tweaks sind außerdem von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] von Neronix17 inspiriert. Schalte denselben Tweak nicht in beiden Mods ein.
 [*]Endlose Entspannung ist von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] von seobongzu inspiriert. Nutze nicht beide gleichzeitig.
+[*]Die Tweaks zu Liebesleben und Psychopathen sind von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702]Less Stupid Romance Attempt (Continued)[/url] von Mlie inspiriert, ursprünglich von Dazz Aephiex. Nutze nicht beide gleichzeitig.
 [/list]
 
 [h2]Übersetzungen[/h2]

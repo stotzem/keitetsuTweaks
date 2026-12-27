@@ -13,7 +13,7 @@ People, World, DLCs); DLC sections only show up when the DLC is active.
 | Buildings | no default storage settings, always refuel turrets, increased facility range, sterile tiles aren't ugly, full deconstruct return, no breakdowns, movable cryptosleep caskets, torches burn forever, deconstructible ancient ruins |
 | Rooms and filth | room stat and space thresholds, filth vanishes with rain and time |
 | Research | tech traversal: a tech level that grows with your research |
-| Colonists | no mood penalty for banishing, endless recreation, no random relations, don't pack food, milder insulting sprees, lower prisoner expectations, skilled stonecutting |
+| Colonists | no mood penalty for banishing, endless recreation, no random relations, considerate romance, orientation matters in relationships, cold psychopaths, don't pack food, milder insulting sprees, lower prisoner expectations, skilled stonecutting |
 | Apparel | hair over clothing, masks with hats |
 | Plants and trees | tidy crop textures |
 | Storyteller and quests | more traders and visitors with Randy, more varied quest rewards, show offered pawns, infestation-blocking floors, orbital trader and trader alerts, colony size, raid strategies |
@@ -34,7 +34,8 @@ The settings explain each tweak below its option.
 - The increased facility range leaves the Anomaly containment buildings (inhibitors,
   harvesters) alone.
 - Don't turn on the same tweak here and in FrozenSnowFox Tweaks or Tweaks Galore, and don't
-  use endless recreation together with Endless Recreation.
+  use endless recreation together with Endless Recreation, or the romance and psychopath tweaks
+  together with Less Stupid Romance Attempt.
 - Tech traversal changes the tech level of the player faction def, which other mods may read
   too. Its research window options only affect the vanilla research window.
 - Torches burn forever leaves braziers alone: the game refuels them in generated throne rooms.
@@ -109,5 +110,7 @@ Many tweaks are inspired by
 FrozenSnowFox and [Tweaks Galore](https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414)
 by Neronix17, endless recreation by
 [Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) by
-seobongzu; the patches here are written from scratch.
+seobongzu, the romance and psychopath tweaks by
+[Less Stupid Romance Attempt (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702)
+by Mlie, originally by Dazz Aephiex; the patches here are written from scratch.
 Licensed under the MIT License, see [LICENSE](LICENSE).

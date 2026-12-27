@@ -205,6 +205,9 @@ namespace KeitetsuTweaks
             Check(l, nameof(s.noDebuffForBanishing), ref s.noDebuffForBanishing);
             Check(l, nameof(s.endlessRecreation), ref s.endlessRecreation);
             Check(l, nameof(s.dontGenerateRelations), ref s.dontGenerateRelations);
+            Check(l, nameof(s.considerateRomance), ref s.considerateRomance);
+            Check(l, nameof(s.orientationMatters), ref s.orientationMatters);
+            Check(l, nameof(s.coldPsychopaths), ref s.coldPsychopaths);
             Check(l, nameof(s.dontPackFood), ref s.dontPackFood);
             Check(l, nameof(s.insultingSpreeNerf), ref s.insultingSpreeNerf);
             Check(l, nameof(s.lowerPrisonerExpectations), ref s.lowerPrisonerExpectations);

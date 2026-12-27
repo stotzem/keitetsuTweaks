@@ -56,6 +56,12 @@ Your tech level grows with your research, with adjustable research costs, hidden
 Idle colonists enjoy recreation instead of wandering around
 [*][b]No random relations[/b]
 New pawns get no random family members
+[*][b]Considerate romance[/b]
+No romance attempts on or by happily taken colonists, or right after a rebuff
+[*][b]Orientation matters in relationships[/b]
+Mismatched couples break up more often and don't marry
+[*][b]Cold psychopaths[/b]
+Their love life and the death of relatives or friends leave psychopaths cold
 [*][b]Don't pack food[/b]
 [*][b]Milder insulting sprees[/b]
 Major instead of minor break, rarer and shorter
@@ -149,6 +155,7 @@ Together with [i]Filth vanishes with rain and time[/i]
 [*]Many tweaks are inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] by FrozenSnowFox. Don't turn on the same tweak in both mods.
 [*]Many tweaks are also inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] by Neronix17. Don't turn on the same tweak in both mods.
 [*]Endless recreation is inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] by seobongzu. Don't use both at the same time.
+[*]The romance and psychopath tweaks are inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702]Less Stupid Romance Attempt (Continued)[/url] by Mlie, originally by Dazz Aephiex. Don't use both at the same time.
 [/list]
 
 [h2]Translations[/h2]
