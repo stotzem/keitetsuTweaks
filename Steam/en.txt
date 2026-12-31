@@ -1,163 +1,26 @@
 Small gameplay tweaks from many different mods, bundled into one personal mod.
 Every tweak is off by default and can be switched on or adjusted in the mod settings.
 
+[url=https://stotzem.github.io/KeitetsuTweaks/][b]All tweaks explained: the full, searchable list[/b][/url]
+
 [h2]Tweaks[/h2]
-[h3]Items and food[/h3]
-[list]
-[*][b]Stackable chunks[/b]
-Stone and slag chunks stack (adjustable stack size)
-[*][b]Insect jelly isn't a meal[/b]
-Colonists eat cooked meals first
-[*][b]Less desirable long-term food[/b]
-Survival meals and pemmican stay in stock for caravans
-[*][b]Table search radius[/b]
-Colonists walk further to find a table (adjustable)
-[*][b]Hay doesn't need cooling[/b]
-[*][b]Pretty precious metals[/b]
-Gold and silver lying around are pretty instead of ugly
-[*][b]Stronger steel[/b]
-Twice the hit points for things made of steel
-[/list]
-[h3]Buildings[/h3]
-[list]
-[*][b]No default storage settings[/b]
-New shelves allow nothing at first
-[*][b]Always refuel turrets[/b]
-Turrets are reloaded as soon as they have used some ammo
-[*][b]Increased facility range[/b]
-Tool cabinets, vitals monitors, gene banks etc. link over a larger distance and through walls (adjustable)
-[*][b]Sterile tiles aren't ugly[/b]
-Beauty 0 instead of -1
-[*][b]Full deconstruct return[/b]
-Deconstructing returns all resources instead of half
-[*][b]No breakdowns[/b]
-[*][b]Movable cryptosleep caskets[/b]
-[*][b]Torches burn forever[/b]
-Torch lamps, wall torches and darktorches need no wood
-[*][b]Deconstructible ancient ruins[/b]
-Wrecks and ruins return slag, or steel and components
-[/list]
-[h3]Rooms and filth[/h3]
-[list]
-[*][b]Room stat thresholds[/b]
-Rooms reach [i]impressive[/i], [i]rich[/i] or [i]spacious[/i] sooner (adjustable)
-[*][b]Filth vanishes with rain and time[/b]
-Rain washes away all filth, old filth vanishes after about two weeks
-[*][b]Fridge as a room type[/b]
-[/list]
-[h3]Research[/h3]
-[list]
-[*][b]Tech traversal[/b]
-Your tech level grows with your research, with adjustable research costs, hidden research and a counter in the research window
-[/list]
-[h3]Colonists[/h3]
-[list]
-[*][b]No mood penalty for banishing[/b]
-[*][b]Endless recreation[/b]
-Idle colonists enjoy recreation instead of wandering around
-[*][b]No random relations[/b]
-New pawns get no random family members
-[*][b]Considerate romance[/b]
-No romance attempts on or by happily taken colonists, or right after a rebuff
-[*][b]Orientation matters in relationships[/b]
-Mismatched couples break up more often and don't marry
-[*][b]Cold psychopaths[/b]
-Their love life and the death of relatives or friends leave psychopaths cold
-[*][b]Don't pack food[/b]
-[*][b]Milder insulting sprees[/b]
-Major instead of minor break, rarer and shorter
-[*][b]Lower prisoner expectations[/b]
-[*][b]Skilled stonecutting[/b]
-Cutting stone trains crafting, skilled crafters cut faster
-[/list]
-[h3]Apparel[/h3]
-[list]
-[*][b]Render hair over clothing[/b]
-Long hair stays visible over dusters and parkas from behind
-[*][b]Wear masks with hats[/b]
-[/list]
+[h3]Colony[/h3]
+Stackable chunks, hay that doesn't need cooling, a larger facility range, no breakdowns, full deconstruct return and filth that rain washes away. With tech traversal, your tech level grows with your research.
+[h3]People[/h3]
+Endless recreation, considerate romance, no random relations, milder insulting sprees, lower prisoner expectations, and long hair that lies over coats instead of vanishing under them.
 [h3]Behavior[/h3]
+Colonists clean before work and eating, gather all ingredients in one go, use up what spoils first, avoid pointless detours and spend their recreation outdoors.
+[h3]World[/h3]
+More traders and visitors with Randy, more varied quest rewards, trader alerts, floors that block infestations, adjustable colony size and raid strategies.
+[h3]DLCs[/h3]
 [list]
-[*][b]Cleaning[/b]
-Before work and eating, between fetching and crafting, after tending; switch on workbenches; no clearing of falling snow
-[*][b]Work and hauling[/b]
-Gather all ingredients first, haul them to storage first, use spoiling ones first, sensible detours, full ingredient list, unload button, interrupted items back into the inventory
-[*][b]Food and drugs[/b]
-Spoiling meals first, sweets in moderation, pack food sooner, hay for taming, treats for patients, smarter drug policies, any drug from the inventory, ingredients in found meals, insect meat stacks
-[*][b]Leisure[/b]
-Shorter drinking and meditating, recreation outdoors, mood recovers while asleep, idle colonists avoid bad weather and other people's rooms
+[*][b]Royalty:[/b] replantable anima trees, anima grass that never dies, meditation next to buildings
+[*][b]Ideology:[/b] no meme limit, unlocked ideoligion buildings, all roles are capable
+[*][b]Biotech:[/b] larger gene banks, replantable polux trees
+[*][b]Anomaly:[/b] movable void monolith and obelisks
+[*][b]Odyssey:[/b] cheap grav anchors, replantable archean trees
 [/list]
-[h3]Plants and trees[/h3]
-[list]
-[*][b]Tidy crop textures[/b]
-Rice and haygrass fields look orderly
-[/list]
-[h3]Storyteller and quests[/h3]
-[list]
-[*][b]More traders and visitors with Randy[/b]
-Randy sends caravans, visitors and orbital traders more often
-[*][b]More varied quest rewards[/b]
-Devilstrand, hyperweave, synthread, jade, leather, wool and obsidian besides gold, plasteel and uranium
-[*][b]Show offered pawns[/b]
-Quests that offer a pawn show their details
-[*][b]Infestation-blocking floors[/b]
-No infestations on stone or metal floors
-[*][b]Orbital trader alert[/b] and [b]trader alert[/b]
-[*][b]Colony size[/b]
-Set the colony sizes the storyteller aims for
-[*][b]Raid strategies[/b]
-Switch off sieges, sappers, breachers and other strategies
-[/list]
-[h3]Royalty[/h3]
-[list]
-[*][b]Gunlinks give mortar accuracy[/b]
-[*][b]Anima grass never dies[/b]
-[*][b]Meditation ignores nearby buildings[/b]
-Anima tree, nature shrines and animus stones
-[*][b]Replantable anima trees[/b]
-[*][b]No backstory limits for meditation[/b]
-Everyone can use natural and artistic meditation focus
-[*][b]Higher royal apparel counts for lower titles[/b]
-[/list]
-[h3]Ideology[/h3]
-[list]
-[*][b]All roles are capable[/b]
-Roles no longer disable work, specialists may use any weapon
-[*][b]Artists are production specialists[/b]
-Artistic skill also qualifies for the role
-[*][b]Gauranlen trees ignore nearby buildings[/b]
-[*][b]Replantable Gauranlen trees[/b]
-[*][b]Unlocked ideoligion buildings[/b]
-Altars, slab beds, sleep accelerators, ideoligion floors etc. without the meme
-[*][b]No desired apparel[/b]
-[*][b]Slave body straps for nudists[/b]
-[*][b]No meme limit[/b]
-[*][b]You look fine![/b]
-Colonists stop going to the styling station on their own
-[*][b]Proper suppression[/b]
-Suppressed slaves don't rebel (adjustable threshold)
-[/list]
-[h3]Biotech[/h3]
-[list]
-[*][b]Larger gene banks[/b]
-More genepacks per gene bank (adjustable)
-[*][b]Polux trees ignore nearby buildings[/b]
-[*][b]Replantable polux trees[/b]
-[/list]
-[h3]Anomaly[/h3]
-[list]
-[*][b]Movable anomalies[/b]
-The void monolith and warped obelisks can be uninstalled, moved and taken along on a gravship
-[*][b]Replantable harbinger trees[/b]
-[*][b]Rain washes away gray flesh and revenant filth[/b]
-Together with [i]Filth vanishes with rain and time[/i]
-[/list]
-[h3]Odyssey[/h3]
-[list]
-[*][b]Replantable archean trees[/b]
-[*][b]Cheap grav anchors[/b]
-100 steel
-[/list]
+These are only examples: [url=https://stotzem.github.io/KeitetsuTweaks/]the full list[/url] has every tweak with its description and options.
 
 [h2]Compatibility[/h2]
 [list]

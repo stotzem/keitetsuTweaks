@@ -1,163 +1,26 @@
 Kleine Gameplay-Tweaks aus vielen verschiedenen Mods, gebündelt in einer eigenen, persönlichen Mod.
 Jeder Tweak ist anfangs aus und lässt sich in den Mod-Einstellungen einschalten oder anpassen.
 
+[url=https://stotzem.github.io/KeitetsuTweaks/de/][b]Alle Tweaks erklärt: die vollständige Liste mit Suche[/b][/url]
+
 [h2]Tweaks[/h2]
-[h3]Gegenstände und Nahrung[/h3]
-[list]
-[*][b]Stapelbare Brocken[/b]
-Felsbrocken und Stahlschrott lassen sich stapeln (Stapelgröße einstellbar)
-[*][b]Insektengelee ist keine Mahlzeit[/b]
-Kolonisten essen zuerst gekochte Mahlzeiten
-[*][b]Weniger begehrte Vorratsnahrung[/b]
-Überlebensrationen und Pemmikan bleiben für Karawanen auf Lager
-[*][b]Suchradius für Tische[/b]
-Kolonisten gehen weiter, um einen Tisch zu finden (einstellbar)
-[*][b]Heu muss nicht gekühlt werden[/b]
-[*][b]Schöne Edelmetalle[/b]
-Herumliegendes Gold und Silber ist schön statt hässlich
-[*][b]Stärkerer Stahl[/b]
-Doppelte Trefferpunkte für Dinge aus Stahl
-[/list]
-[h3]Gebäude[/h3]
-[list]
-[*][b]Keine Standard-Lagereinstellungen[/b]
-Neue Regale erlauben anfangs nichts
-[*][b]Geschütztürme immer nachladen[/b]
-Geschütztürme werden nachgeladen, sobald sie etwas Munition verbraucht haben
-[*][b]Größere Reichweite für angeschlossene Bauwerke[/b]
-Werkzeugschränke, Vitalmonitore, Genbanken usw. reichen weiter und durch Wände (einstellbar)
-[*][b]Sterile Fliesen sind nicht hässlich[/b]
-Attraktivität 0 statt -1
-[*][b]Voller Ertrag beim Abreißen[/b]
-Abreißen gibt alle Baukosten zurück statt der Hälfte
-[*][b]Keine Defekte[/b]
-[*][b]Bewegliche Kryptoschlafkapseln[/b]
-[*][b]Fackeln brennen ewig[/b]
-Fackeln, Wandfackeln und Dunkelfackeln brauchen kein Holz
-[*][b]Abreißbare antike Ruinen[/b]
-Wracks und Ruinen geben Stahlschrott oder Stahl und Bauteile zurück
-[/list]
-[h3]Räume und Schmutz[/h3]
-[list]
-[*][b]Schwellen für Raumwerte[/b]
-Räume werden früher [i]imposant[/i], [i]reich[/i] oder [i]geräumig[/i] (einstellbar)
-[*][b]Schmutz verschwindet mit Regen und Zeit[/b]
-Regen wäscht jeden Schmutz weg, alter Schmutz verschwindet nach etwa zwei Wochen
-[*][b]Kühlraum als Raumtyp[/b]
-[/list]
-[h3]Forschung[/h3]
-[list]
-[*][b]Technologischer Aufstieg[/b]
-Deine Technologiestufe wächst mit deiner Forschung (Kosten einstellbar, Zähler im Forschungsfenster)
-[/list]
-[h3]Kolonisten[/h3]
-[list]
-[*][b]Kein Stimmungsmalus fürs Verbannen[/b]
-[*][b]Endlose Entspannung[/b]
-Untätige Kolonisten entspannen sich, statt herumzulaufen
-[*][b]Keine zufällige Verwandtschaft[/b]
-Neue Personen bekommen keine zufälligen Verwandten
-[*][b]Rücksichtsvolles Umwerben[/b]
-Kein Umwerben, wenn jemand glücklich vergeben ist, oder kurz nach einer Abfuhr
-[*][b]Orientierung zählt in Beziehungen[/b]
-Unpassende Paare trennen sich öfter und heiraten nicht
-[*][b]Gefühlskalte Psychopathen[/b]
-Ihr Liebesleben und der Tod von Verwandten oder Freunden lassen Psychopathen kalt
-[*][b]Kein Essen einpacken[/b]
-[*][b]Mildere Beleidigungstouren[/b]
-Schwerer statt leichter Zusammenbruch, seltener und kürzer
-[*][b]Niedrigere Erwartungen von Gefangenen[/b]
-[*][b]Geschickte Steinbearbeitung[/b]
-Steinschneiden trainiert Handwerk, geschickte Handwerker schneiden schneller
-[/list]
-[h3]Kleidung[/h3]
-[list]
-[*][b]Haare über der Kleidung zeichnen[/b]
-Lange Haare bleiben von hinten über Staubmantel und Parka sichtbar
-[*][b]Masken mit Hüten tragen[/b]
-[/list]
+[h3]Kolonie[/h3]
+Stapelbare Brocken, Heu, das nicht gekühlt werden muss, mehr Reichweite für angeschlossene Bauwerke, keine Defekte, voller Ertrag beim Abreißen und Schmutz, den der Regen wegwäscht. Auf Wunsch wächst deine Technologiestufe mit deiner Forschung.
+[h3]Bewohner[/h3]
+Endlose Entspannung, rücksichtsvolles Umwerben, keine zufällige Verwandtschaft, mildere Beleidigungstouren, niedrigere Erwartungen von Gefangenen und lange Haare, die über dem Mantel liegen, statt darunter zu verschwinden.
 [h3]Verhalten[/h3]
+Kolonisten putzen vor Arbeit und Essen, sammeln alle Zutaten auf einmal ein, verbrauchen Verderbliches zuerst, machen keine unsinnigen Umwege und entspannen sich im Freien.
+[h3]Welt[/h3]
+Mehr Händler und Besucher mit Randy, abwechslungsreichere Quest-Belohnungen, Hinweise auf Händler, Böden, die Insektenplagen verhindern, einstellbare Koloniegröße und Überfallstrategien.
+[h3]DLCs[/h3]
 [list]
-[*][b]Putzen[/b]
-Vor Arbeit und Essen, nach dem Behandeln; Schalter an Werkbänken
-[*][b]Arbeit und Tragen[/b]
-Zutaten einsammeln oder erst ins Lager tragen, Verderbliches zuerst, sinnvolle Umwege, volle Zutatenliste, Knopf zum Ausladen
-[*][b]Essen und Drogen[/b]
-Verderbliches zuerst, Naschen in Maßen, Heu zum Zähmen, Leckereien für Patienten, klügere Drogenrichtlinien, Zutaten in fremden Mahlzeiten
-[*][b]Freizeit[/b]
-Entspannung im Freien, Stimmung erholt sich im Schlaf, Untätige meiden Regen und fremde Zimmer
+[*][b]Royalty:[/b] umpflanzbare Animabäume, Animagras, das nie stirbt, Meditieren neben Gebäuden
+[*][b]Ideology:[/b] beliebig viele Glaubensgrundlagen, freigeschaltete Gebäude der Ideologie, alle Rollen sind arbeitsfähig
+[*][b]Biotech:[/b] größere Genbanken, umpflanzbare Poluxbäume
+[*][b]Anomaly:[/b] beweglicher Monolith der Leere und bewegliche Obelisken
+[*][b]Odyssey:[/b] günstige Gravanker, umpflanzbare Archebäume
 [/list]
-[h3]Pflanzen und Bäume[/h3]
-[list]
-[*][b]Ordentliche Felder[/b]
-Reis- und Heugrasfelder sehen aufgeräumt aus
-[/list]
-[h3]Erzähler und Quests[/h3]
-[list]
-[*][b]Mehr Händler und Besucher bei Randy[/b]
-Randy schickt häufiger Karawanen, Besucher und Orbitalhändler
-[*][b]Abwechslungsreichere Questbelohnungen[/b]
-Teufelsgarn, Hypergewebe, Syngarn, Jade, Leder, Wolle und Obsidian neben Gold, Plastahl und Uran
-[*][b]Angebotene Personen zeigen[/b]
-Quests, die eine Person anbieten, zeigen deren Details
-[*][b]Böden gegen Insektenplagen[/b]
-Keine Insektenplagen auf Böden aus Stein oder Metall
-[*][b]Hinweis auf Orbitalhändler[/b] und [b]Hinweis auf Händler[/b]
-[*][b]Koloniegröße[/b]
-Lege fest, welche Koloniegröße der Erzähler anstrebt
-[*][b]Überfallstrategien[/b]
-Schalte Belagerungen, Pioniere, Durchbrecher und andere Strategien ab
-[/list]
-[h3]Royalty[/h3]
-[list]
-[*][b]Gunlinks verbessern die Mörsergenauigkeit[/b]
-[*][b]Animagras stirbt nie[/b]
-[*][b]Meditation ignoriert Gebäude in der Nähe[/b]
-Animabaum, Naturschreine und Animussteine
-[*][b]Umpflanzbare Animabäume[/b]
-[*][b]Keine Hintergrund-Grenzen beim Meditieren[/b]
-Alle können natürlichen und künstlerischen Meditationsfokus nutzen
-[*][b]Höhere königliche Kleidung reicht für niedrigere Titel[/b]
-[/list]
-[h3]Ideology[/h3]
-[list]
-[*][b]Alle Rollen sind arbeitsfähig[/b]
-Rollen verbieten keine Arbeiten mehr, Spezialisten dürfen jede Waffe benutzen
-[*][b]Künstler als Produktionsspezialisten[/b]
-Auch die Kunst-Fertigkeit qualifiziert für die Rolle
-[*][b]Gauralanbäume ignorieren Gebäude in der Nähe[/b]
-[*][b]Umpflanzbare Gauralanbäume[/b]
-[*][b]Freigeschaltete Gebäude der Ideologie[/b]
-Altäre, Plattenbetten, Schlafbeschleuniger, Böden der Ideologie usw. ohne die Glaubensgrundlage
-[*][b]Keine gewünschte Kleidung[/b]
-[*][b]Sklavenkörpergurte für Nudisten[/b]
-[*][b]Keine Grenze für Glaubensgrundlagen[/b]
-[*][b]Du siehst gut aus![/b]
-Kolonisten gehen nicht mehr von selbst zur Styling-Station
-[*][b]Wirksame Unterdrückung[/b]
-Unterdrückte Sklaven rebellieren nicht (Schwelle einstellbar)
-[/list]
-[h3]Biotech[/h3]
-[list]
-[*][b]Größere Genbanken[/b]
-Mehr Genpakete pro Genbank (einstellbar)
-[*][b]Poluxbäume ignorieren Gebäude in der Nähe[/b]
-[*][b]Umpflanzbare Poluxbäume[/b]
-[/list]
-[h3]Anomaly[/h3]
-[list]
-[*][b]Bewegliche Anomalien[/b]
-Der Monolith der Leere und die verzerrten Obelisken lassen sich demontieren und versetzen, auch auf ein Gravschiff
-[*][b]Umpflanzbare Heroldbäume[/b]
-[*][b]Regen wäscht graues Fleisch und Wiedergänger-Schmutz weg[/b]
-Zusammen mit [i]Schmutz verschwindet mit Regen und Zeit[/i]
-[/list]
-[h3]Odyssey[/h3]
-[list]
-[*][b]Umpflanzbare Archebäume[/b]
-[*][b]Günstige Gravanker[/b]
-100 Stahl
-[/list]
+Das sind nur Beispiele: [url=https://stotzem.github.io/KeitetsuTweaks/de/]Die vollständige Liste[/url] zeigt jeden Tweak mit Beschreibung und Optionen.
 
 [h2]Kompatibilität[/h2]
 [list]

@@ -27,7 +27,8 @@ People, Behavior, World, DLCs); DLC sections only show up when the DLC is active
 | Anomaly | movable monolith and obelisks, replantable harbinger trees, rain washes away gray flesh and revenant filth |
 | Odyssey | replantable archean trees, cheap grav anchors |
 
-The settings explain each tweak below its option.
+The settings explain each tweak below its option. The same descriptions are on the
+[website](https://stotzem.github.io/KeitetsuTweaks/), which is generated from them (`docs/`, don't edit it by hand).
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854556883) ·
 [Source on GitHub](https://github.com/stotzem/KeitetsuTweaks)

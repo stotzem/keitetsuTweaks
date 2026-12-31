@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>keitetsu’s Tweaks – Alle Tweaks</title>
+<meta name="description" content="Kleine Gameplay-Tweaks aus vielen verschiedenen Mods, gebündelt in einer eigenen, persönlichen Mod. Jeder Tweak ist anfangs aus und lässt sich in den Mod-Einstellungen einschalten oder anpassen.">
+<meta name="theme-color" content="#452215">
+<link rel="alternate" hreflang="en" href="https://stotzem.github.io/KeitetsuTweaks/">
+<link rel="alternate" hreflang="de" href="https://stotzem.github.io/KeitetsuTweaks/de/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%22-72%20-72%20144%20144%22%3E%3Cstyle%3E.line%7Bfill%3Anone%3Bstroke%3A%23eaf4fb%3Bstroke-width%3A8%3Bstroke-linecap%3Around%7D%3C/style%3E%3Ccircle%20r%3D%2270%22%20fill%3D%22%236a3420%22/%3E%3Ccircle%20class%3D%22line%22%20r%3D%2266%22/%3E%3Cpath%20class%3D%22line%22%20stroke-width%3D%225%22%20d%3D%22M-38%2C-26%20H7%20M25%2C-26%20H38%22/%3E%3Ccircle%20cx%3D%2216%22%20cy%3D%22-26%22%20r%3D%229%22%20fill%3D%22%23eaf4fb%22/%3E%3Cpath%20class%3D%22line%22%20stroke-width%3D%225%22%20d%3D%22M-38%2C0%20H-29%20M-11%2C0%20H38%22/%3E%3Ccircle%20cx%3D%22-20%22%20cy%3D%220%22%20r%3D%229%22%20fill%3D%22%23eaf4fb%22/%3E%3Cpath%20class%3D%22line%22%20stroke-width%3D%225%22%20d%3D%22M-38%2C26%20H-1%20M17%2C26%20H38%22/%3E%3Ccircle%20cx%3D%228%22%20cy%3D%2226%22%20r%3D%229%22%20fill%3D%22%23eaf4fb%22/%3E%3C/svg%3E">
+<style>
+:root {
+    color-scheme: dark;
+    --paper: #6a3420;
+    --block: #452215;
+    --accent: #f0a050;
+    --line: #eaf4fb;
+    --faint: color-mix(in srgb, var(--line) 26%, transparent);
+    --side: 15rem;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 5.5rem; }
+body {
+    margin: 0;
+    background: var(--block);
+    color: var(--line);
+    font: 1rem/1.55 "Noto Sans", system-ui, "Segoe UI", Roboto, sans-serif;
+}
+a { color: var(--accent); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+h1, h2, h3 { line-height: 1.15; text-wrap: balance; }
+.wrap { max-width: 70rem; margin: 0 auto; padding: 0 1.25rem; }
+[hidden] { display: none !important; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* The sheet: grid paper and drawing, as in the preview image */
+.sheet {
+    background-color: var(--paper);
+    background-image:
+        linear-gradient(rgb(234 244 251 / .09) 2px, transparent 2px), linear-gradient(90deg, rgb(234 244 251 / .09) 2px, transparent 2px),
+        linear-gradient(rgb(234 244 251 / .08) 1px, transparent 1px), linear-gradient(90deg, rgb(234 244 251 / .08) 1px, transparent 1px);
+    background-size: 90px 90px, 90px 90px, 18px 18px, 18px 18px;
+    border-bottom: 2px solid var(--line);
+}
+.sheet .wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 26rem); gap: 1rem 3rem; align-items: center; padding-block: 1.25rem 2.5rem; }
+.lang { grid-column: 1 / -1; display: flex; gap: 1.25rem; justify-content: flex-end; }
+.lang [aria-current] { color: var(--line); text-decoration: none; font-weight: 700; }
+h1 { margin: 0 0 1rem; color: #fff; font-size: clamp(2.3rem, 6vw, 3.9rem); font-weight: 900; letter-spacing: -.02em; }
+.intro { max-width: 36rem; margin: 0 0 1.5rem; font-size: 1.1rem; }
+.links { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin: 0; }
+.button { padding: .6rem 1.1rem; background: var(--accent); color: var(--block); font-weight: 700; text-decoration: none; }
+.button:hover { background: #fff; }
+.drawing { width: 100%; height: auto; }
+.line, .thin, .hidden, .axis { fill: none; stroke: var(--line); stroke-width: 6; stroke-linejoin: round; stroke-linecap: round; }
+.thin { stroke-width: 3; opacity: .7; }
+.hidden { stroke-dasharray: 18 14; opacity: .8; }
+.axis { stroke-width: 3; stroke-dasharray: 26 10 6 10; opacity: .5; }
+
+/* Search */
+.search { position: sticky; top: 0; z-index: 1; background: var(--block); border-bottom: 1px solid var(--faint); }
+.search .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem 1rem; padding-block: .8rem; }
+.search input { flex: 1 1 14rem; min-width: 0; padding: .55rem .8rem; border: 1px solid var(--line); border-radius: 0; background: var(--paper); color: #fff; font: inherit; }
+.search input::placeholder { color: var(--line); opacity: .75; }
+.search output { font-variant-numeric: tabular-nums; }
+
+/* Contents beside the list */
+.columns { display: grid; grid-template-columns: var(--side) minmax(0, 1fr); gap: 3rem; padding-block: 2rem 4rem; }
+.contents { position: sticky; top: 5.5rem; align-self: start; max-height: calc(100vh - 7rem); overflow-y: auto; font-size: .95rem; scrollbar-width: thin; scrollbar-color: var(--faint) transparent; }
+.contents ul { margin: 0 0 .9rem; padding: 0; list-style: none; }
+.contents a { display: block; padding: .12rem 0; color: var(--line); text-decoration: none; }
+.contents a:hover { color: var(--accent); text-decoration: underline; }
+.contents .top { color: var(--accent); font-weight: 700; }
+
+.group > h2, .more > h2 { margin: 0 0 .4rem; color: var(--accent); font-size: 1.9rem; font-weight: 900; }
+.note { margin: 0 0 1.75rem; }
+.group { margin-bottom: 3.5rem; }
+.group p, .more p { max-width: 42rem; margin: 0 0 1rem; }
+.section { margin-top: 2rem; }
+.section h3 { margin: 0 0 .25rem; color: #fff; font-size: 1.3rem; }
+
+/* The parts list */
+.tweaks { margin: .9rem 0 0; padding: 0; list-style: none; border-bottom: 1px solid var(--faint); }
+.tweak { display: grid; grid-template-columns: minmax(0, 15rem) minmax(0, 1fr); gap: .25rem 1.75rem; padding: .8rem 0; border-top: 1px solid var(--faint); }
+.tweak:target { background: var(--paper); box-shadow: 0 0 0 .6rem var(--paper); }
+.name { color: #fff; font-weight: 700; overflow-wrap: break-word; hyphens: auto; }
+.anchor { padding: 0 .35em; font-weight: 400; text-decoration: none; opacity: 0; }
+.tweak:hover .anchor, .anchor:focus-visible { opacity: 1; }
+@media (hover: none) { .anchor { opacity: .6; } }
+.star { color: var(--accent); }
+.tweak p { margin: 0; }
+.options { margin: .6rem 0 0; padding: 0 0 0 1rem; list-style: none; border-left: 2px solid var(--faint); font-size: .94rem; }
+.options li + li { margin-top: .45rem; }
+.options b { color: #fff; }
+.range { white-space: nowrap; font-variant-numeric: tabular-nums; }
+.none { font-size: 1.1rem; }
+
+.more { max-width: 46rem; margin-bottom: 2.5rem; }
+.more li { margin-bottom: .4rem; }
+footer { border-top: 1px solid var(--faint); padding-block: 1.25rem 2rem; }
+
+@media (max-width: 56rem) {
+    .sheet .wrap { grid-template-columns: minmax(0, 1fr); }
+    .drawing { max-width: 24rem; order: -1; }
+    .lang { order: -2; }
+    .columns { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
+    .contents { position: static; max-height: none; columns: 2; }
+    .contents ul { break-inside: avoid; }
+}
+@media (max-width: 40rem) {
+    .tweak { grid-template-columns: minmax(0, 1fr); }
+}
+@media print { .search, .contents, .lang { display: none; } }
+</style>
+</head>
+<body>
+<header class="sheet">
+<div class="wrap">
+<nav class="lang" aria-label="Sprache"><a href="../" lang="en" hreflang="en">English</a><a href="./" aria-current="page">Deutsch</a></nav>
+<div>
+<h1>keitetsu’s Tweaks</h1>
+<p class="intro">Kleine Gameplay-Tweaks aus vielen verschiedenen Mods, gebündelt in einer eigenen, persönlichen Mod. Jeder Tweak ist anfangs aus und lässt sich in den Mod-Einstellungen einschalten oder anpassen.</p>
+<p class="links"><a class="button" href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854556883">Im Steam Workshop abonnieren</a> <a href="https://github.com/stotzem/KeitetsuTweaks">GitHub</a></p>
+</div>
+<svg class="drawing" viewBox="195 40 960 455" aria-hidden="true"><g id="drawing">
+        <!-- Gear -->
+        <g transform="translate(430,268)">
+            <path class="line" d="M148,-25 185,-19 185,19 148,25 141,52 170,76 150,109 116,96 96,116 109,150 76,170 52,141 25,148 19,185 -19,185 -25,148 -52,141 -76,170 -109,150 -96,116 -116,96 -150,109 -170,76 -141,52 -148,25 -185,19 -185,-19 -148,-25 -141,-52 -170,-76 -150,-109 -116,-96 -96,-116 -109,-150 -76,-170 -52,-141 -25,-148 -19,-185 19,-185 25,-148 52,-141 76,-170 109,-150 96,-116 116,-96 150,-109 170,-76 141,-52 Z"/>
+            <circle class="line" r="62"/>
+            <circle class="thin" stroke-dasharray="14 14" r="112"/>
+            <path class="axis" d="M-225,0 H225 M0,-215 V205"/>
+        </g>
+        <!-- Sliders -->
+        <path class="line" d="M740,160 H980 M1032,160 H1120"/>
+        <circle class="line" cx="1006" cy="160" r="26"/>
+        <path class="thin" d="M740,196 v12 M816,196 v12 M892,196 v12 M968,196 v12 M1044,196 v12 M1120,196 v12"/>
+        <path class="line" d="M740,270 H809 M861,270 H1120"/>
+        <circle class="line" cx="835" cy="270" r="26"/>
+        <path class="thin" d="M740,306 v12 M816,306 v12 M892,306 v12 M968,306 v12 M1044,306 v12 M1120,306 v12"/>
+        <path class="line" d="M740,380 H904 M956,380 H1120"/>
+        <circle class="line" cx="930" cy="380" r="26"/>
+        <path class="thin" d="M740,416 v12 M816,416 v12 M892,416 v12 M968,416 v12 M1044,416 v12 M1120,416 v12"/>
+    </g></svg>
+</div>
+</header>
+<div class="search" hidden>
+<div class="wrap">
+<input type="search" id="q" placeholder="Tweaks durchsuchen" aria-label="Tweaks durchsuchen" autocomplete="off">
+<output for="q" id="count"></output>
+</div>
+</div>
+<div class="wrap columns">
+<nav class="contents" aria-label="Inhalt">
+<ul><li><a class="top" href="#Colony">Kolonie</a></li><li><a href="#ItemsAndFood">Gegenstände und Nahrung</a></li><li><a href="#Buildings">Gebäude</a></li><li><a href="#RoomsAndFilth">Räume und Schmutz</a></li><li><a href="#Research">Forschung</a></li></ul>
+<ul><li><a class="top" href="#People">Bewohner</a></li><li><a href="#Colonists">Kolonisten</a></li><li><a href="#Apparel">Kleidung</a></li></ul>
+<ul><li><a class="top" href="#Behavior">Verhalten</a></li><li><a href="#Cleaning">Putzen</a></li><li><a href="#WorkAndHauling">Arbeit und Tragen</a></li><li><a href="#FoodAndDrugs">Essen und Drogen</a></li><li><a href="#Leisure">Freizeit</a></li></ul>
+<ul><li><a class="top" href="#World">Welt</a></li><li><a href="#PlantsAndTrees">Pflanzen und Bäume</a></li><li><a href="#StorytellerAndQuests">Erzähler und Quests</a></li></ul>
+<ul><li><a class="top" href="#DLCs">DLCs</a></li><li><a href="#Royalty">Royalty</a></li><li><a href="#Ideology">Ideology</a></li><li><a href="#Biotech">Biotech</a></li><li><a href="#Anomaly">Anomaly</a></li><li><a href="#Odyssey">Odyssey</a></li></ul>
+<ul><li><a class="top" href="#compatibility">Kompatibilität</a></li><li><a class="top" href="#translations">Übersetzungen</a></li><li><a class="top" href="#contributing">Mitmachen</a></li></ul>
+</nav>
+<main>
+<p class="note">Tweaks mit <span class="star">*</span> wirken erst nach einem Neustart des Spiels.</p>
+<p class="none" hidden>Kein Tweak passt zu deiner Suche.</p>
+<section class="group" id="Colony">
+<h2>Kolonie</h2>
+<p>Tweaks für deine Basis: Gegenstände, Nahrung, Gebäude, Räume und Forschung.</p>
+<section class="section" id="ItemsAndFood">
+<h3>Gegenstände und Nahrung</h3>
+<ul class="tweaks">
+<li class="tweak" id="stackableChunks"><div class="name">Stapelbare Brocken<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#stackableChunks" aria-label="Link zu diesem Tweak: Stapelbare Brocken">#</a></div><div><p>Felsbrocken und Stahlschrott lassen sich stapeln. So passen sie in Regale und werden gemeinsam getragen.</p>
+<ul class="options">
+<li><b>Brocken pro Stapel</b> <span class="range">(2–75, Standard 25)</span><br>Wie viele Brocken auf einen Stapel passen.</li>
+</ul>
+</div></li>
+<li class="tweak" id="insectJellyIsntAMeal"><div class="name">Insektengelee ist keine Mahlzeit<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#insectJellyIsntAMeal" aria-label="Link zu diesem Tweak: Insektengelee ist keine Mahlzeit">#</a></div><div><p>Kolonisten behandeln Insektengelee wie schmackhafte rohe Nahrung statt wie eine leckere Mahlzeit und essen zuerst gekochte Mahlzeiten.</p>
+</div></li>
+<li class="tweak" id="lessDesirableLongTermFood"><div class="name">Weniger begehrte Vorratsnahrung<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#lessDesirableLongTermFood" aria-label="Link zu diesem Tweak: Weniger begehrte Vorratsnahrung">#</a></div><div><p>Kolonisten essen Überlebensrationen und Pemmikan nur, wenn nichts Besseres da ist. So bleiben sie für Karawanen auf Lager.</p>
+</div></li>
+<li class="tweak" id="tableSearchRadius"><div class="name">Suchradius für Tische<a class="anchor" href="#tableSearchRadius" aria-label="Link zu diesem Tweak: Suchradius für Tische">#</a></div><div><p>Kolonisten gehen weiter, um für ihre Mahlzeit einen Tisch zu finden.</p>
+<ul class="options">
+<li><b>Suchradius</b> <span class="range">(10–150, Standard 75)</span><br>Wie weit Kolonisten nach einem Tisch suchen. Im Grundspiel sind es bei den meisten Nahrungsmitteln 32 Felder.</li>
+</ul>
+</div></li>
+<li class="tweak" id="hayDoesntNeedCooling"><div class="name">Heu muss nicht gekühlt werden<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#hayDoesntNeedCooling" aria-label="Link zu diesem Tweak: Heu muss nicht gekühlt werden">#</a></div><div><p>Heu verdirbt nicht mehr. Draußen ohne Dach zerfällt es weiterhin, aber langsam.</p>
+</div></li>
+<li class="tweak" id="prettyPreciousMetals"><div class="name">Schöne Edelmetalle<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#prettyPreciousMetals" aria-label="Link zu diesem Tweak: Schöne Edelmetalle">#</a></div><div><p>Herumliegendes Gold und Silber hat eine Attraktivität von 4 statt -4. Dinge aus Gold und Silber bleiben unverändert.</p>
+</div></li>
+<li class="tweak" id="strongerSteel"><div class="name">Stärkerer Stahl<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#strongerSteel" aria-label="Link zu diesem Tweak: Stärkerer Stahl">#</a></div><div><p>Dinge aus Stahl haben doppelt so viele Trefferpunkte.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="Buildings">
+<h3>Gebäude</h3>
+<ul class="tweaks">
+<li class="tweak" id="noDefaultStorageSettings"><div class="name">Keine Standard-Lagereinstellungen<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#noDefaultStorageSettings" aria-label="Link zu diesem Tweak: Keine Standard-Lagereinstellungen">#</a></div><div><p>Neue Regale und andere Lagergebäude erlauben anfangs nichts, damit sie sich nicht mit beliebigen Gegenständen füllen.</p>
+</div></li>
+<li class="tweak" id="alwaysRefuelTurrets"><div class="name">Geschütztürme immer nachladen<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#alwaysRefuelTurrets" aria-label="Link zu diesem Tweak: Geschütztürme immer nachladen">#</a></div><div><p>Kolonisten laden Geschütztürme nach, sobald sie etwas Munition verbraucht haben. Geschütztürme, die neue Läufe brauchen, werden bei 75 % gewartet.</p>
+</div></li>
+<li class="tweak" id="increasedLinkablesRange"><div class="name">Größere Reichweite für angeschlossene Bauwerke<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#increasedLinkablesRange" aria-label="Link zu diesem Tweak: Größere Reichweite für angeschlossene Bauwerke">#</a></div><div><p>Angeschlossene Bauwerke wie Werkzeugschränke, Vitalmonitore und Genbanken verbinden sich über eine größere Entfernung und durch Wände und müssen nicht mehr direkt neben ihrem Gebäude stehen. Eindämmungsgebäude aus Anomaly behalten ihre Reichweite.</p>
+<ul class="options">
+<li><b>Reichweite</b> <span class="range">(10–100, Standard 50)</span><br>Die Entfernung, über die sich angeschlossene Bauwerke verbinden. Bauwerke mit größerer Reichweite im Grundspiel behalten diese.</li>
+</ul>
+</div></li>
+<li class="tweak" id="sterileTilesArentUgly"><div class="name">Sterile Fliesen sind nicht hässlich<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#sterileTilesArentUgly" aria-label="Link zu diesem Tweak: Sterile Fliesen sind nicht hässlich">#</a></div><div><p>Sterile Fliesen haben eine Attraktivität von 0 statt -1.</p>
+</div></li>
+<li class="tweak" id="fullDeconstructReturn"><div class="name">Voller Ertrag beim Abreißen<a class="anchor" href="#fullDeconstructReturn" aria-label="Link zu diesem Tweak: Voller Ertrag beim Abreißen">#</a></div><div><p>Ein abgerissenes Gebäude oder ein abgerissener Boden gibt alle Baukosten zurück statt der Hälfte. So kostet das Versetzen von Gebäuden, die sich nicht demontieren lassen, nichts.</p>
+</div></li>
+<li class="tweak" id="noBreakdowns"><div class="name">Keine Defekte<a class="anchor" href="#noBreakdowns" aria-label="Link zu diesem Tweak: Keine Defekte">#</a></div><div><p>Gebäude gehen nicht mehr kaputt und brauchen keine Bauteile zur Reparatur. Bereits defekte Gebäude bleiben defekt, bis sie repariert sind.</p>
+</div></li>
+<li class="tweak" id="minifiableCryptosleepCaskets"><div class="name">Bewegliche Kryptoschlafkapseln<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#minifiableCryptosleepCaskets" aria-label="Link zu diesem Tweak: Bewegliche Kryptoschlafkapseln">#</a></div><div><p>Kryptoschlafkapseln, auch antike, lassen sich demontieren und versetzen. Eine belegte Kapsel behält ihren Insassen.</p>
+</div></li>
+<li class="tweak" id="lagFreeLamps"><div class="name">Fackeln brennen ewig<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#lagFreeLamps" aria-label="Link zu diesem Tweak: Fackeln brennen ewig">#</a></div><div><p>Fackeln, Wandfackeln und Dunkelfackeln brauchen kein Holz mehr. Das spart auch etwas Leistung. Feuerschalen und Lagerfeuer brauchen weiter Brennstoff.</p>
+</div></li>
+<li class="tweak" id="ancientDeconstruction"><div class="name">Abreißbare antike Ruinen<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#ancientDeconstruction" aria-label="Link zu diesem Tweak: Abreißbare antike Ruinen">#</a></div><div><p>Antike Wracks und Ruinen (Autos, Kampfläufer-Überreste, Rohrleitungen ...) lassen sich abreißen, statt sie nur angreifen zu können. Sie geben Stahlschrott zurück.</p>
+<ul class="options">
+<li><b>Nützliche Materialien zurückgeben</b><br>Antike Ruinen geben je nach Größe Stahl und Bauteile zurück statt Stahlschrott.</li>
+</ul>
+</div></li>
+</ul>
+</section>
+<section class="section" id="RoomsAndFilth">
+<h3>Räume und Schmutz</h3>
+<ul class="tweaks">
+<li class="tweak" id="roomStatThresholds"><div class="name">Schwellen für Raumwerte<a class="anchor" href="#roomStatThresholds" aria-label="Link zu diesem Tweak: Schwellen für Raumwerte">#</a></div><div><p>Skaliert den Eindruck, den Reichtum und die Attraktivität, die ein Raum für jede Stufe braucht („gut“, „sehr imposant“ …). Niedrigere Werte machen gute Räume leichter erreichbar. 100 % entspricht dem Grundspiel. <span class="range">(25 %–100 %, Standard 100 %)</span></p>
+</div></li>
+<li class="tweak" id="roomSpaceThresholds"><div class="name">Schwellen für Freiraum<a class="anchor" href="#roomSpaceThresholds" aria-label="Link zu diesem Tweak: Schwellen für Freiraum">#</a></div><div><p>Skaliert den Freiraum, den ein Raum für jede Stufe braucht. 100 % entspricht dem Grundspiel. <span class="range">(25 %–100 %, Standard 100 %)</span></p>
+</div></li>
+<li class="tweak" id="filthVanishes"><div class="name">Schmutz verschwindet mit Regen und Zeit<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#filthVanishes" aria-label="Link zu diesem Tweak: Schmutz verschwindet mit Regen und Zeit">#</a></div><div><p>Regen wäscht jeden Schmutz weg, und Schmutz, der 15 Tage oder länger bliebe, verschwindet nach 14 bis 15 Tagen.</p>
+</div></li>
+<li class="tweak" id="fridgeRooms"><div class="name">Kühlraum als Raumtyp<a class="anchor" href="#fridgeRooms" aria-label="Link zu diesem Tweak: Kühlraum als Raumtyp">#</a></div><div><p>Ein Lagerraum mit einer Kühlung, die auf unter 10 °C eingestellt ist, heißt „Kühlraum“ statt „Lagerraum“. Gilt, sobald sich am Raum das nächste Mal etwas ändert.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="Research">
+<h3>Forschung</h3>
+<ul class="tweaks">
+<li class="tweak" id="techTraversal"><div class="name">Technologischer Aufstieg<a class="anchor" href="#techTraversal" aria-label="Link zu diesem Tweak: Technologischer Aufstieg">#</a></div><div><p>Die Technologiestufe deiner Kolonie wächst mit deiner Forschung: Sobald genug Forschung ihrer aktuellen Stufe erledigt ist, steigt sie eine Stufe auf. Forschung über deiner Stufe kostet mehr, wie im Grundspiel.</p>
+<ul class="options">
+<li><b>Auf der niedrigsten Stufe beginnen</b><br>Die Technologiestufe beginnt bei der niedrigsten Stufe unten statt bei der deines Szenarios. Eine abgestürzte Kolonie startet dann neolithisch und arbeitet sich hoch.</li>
+<li><b>Niedrigste Technologiestufe</b><br>Unter diese Stufe fällt die Technologiestufe nie. Im Grundspiel gibt es keine Forschung unter neolithisch.</li>
+<li><b>Höchste Technologiestufe</b><br>Über diese Stufe steigt die Technologiestufe nie. Forschung darüber bleibt möglich, kostet aber immer mehr.</li>
+<li><b>Forschung zum Aufstieg</b> <span class="range">(5 %–100 %, Standard 80 %)</span><br>Wie viel der Forschung deiner aktuellen Technologiestufe erledigt sein muss, bevor du aufsteigst.</li>
+<li><b>Mehrkosten pro Stufe über dir</b> <span class="range">(0 %–200 %, Standard 50 %)</span><br>Forschung über deiner Technologiestufe kostet pro Stufe so viel mehr. Im Grundspiel sind es 50 %, gezählt höchstens ab industriell; hier zählt jede Stufe.</li>
+<li><b>Rabatt pro Stufe unter dir</b> <span class="range">(0 %–50 %, Standard 0 %)</span><br>Forschung unter deiner Technologiestufe kostet pro Stufe so viel weniger, höchstens 95 %. Im Grundspiel gibt es keinen Rabatt.</li>
+<li><b>Technologiestufe im Forschungsfenster zeigen</b><br>Das Forschungsfenster zeigt deine Technologiestufe und wie viel der Stufe des gewählten Projekts du abgeschlossen hast. Nur im Forschungsfenster des Grundspiels.</li>
+<li><b>Forschung über deiner Stufe ausblenden</b><br>Das Forschungsfenster blendet Projekte über deiner Technologiestufe aus, bis du sie erreichst.</li>
+<li><b>Noch nicht startbare Forschung ausblenden</b><br>Das Forschungsfenster blendet Projekte aus, deren Voraussetzungen noch nicht erforscht sind.</li>
+<li><b>Forschung mit Techplänen nicht zählen</b><br>Forschung, die Techpläne braucht, zählt nicht für die Technologiestufe. So musst du für den Aufstieg nicht auf Techpläne warten.</li>
+<li><b>Nur Forschung aus Grundspiel und DLCs zählen</b><br>Forschung aus Mods zählt nicht für die Technologiestufe.</li>
+</ul>
+</div></li>
+</ul>
+</section>
+</section>
+<section class="group" id="People">
+<h2>Bewohner</h2>
+<p>Tweaks für deine Kolonisten und Gefangenen: Stimmung, Bedürfnisse, Arbeit und Kleidung.</p>
+<section class="section" id="Colonists">
+<h3>Kolonisten</h3>
+<ul class="tweaks">
+<li class="tweak" id="noDebuffForBanishing"><div class="name">Kein Stimmungsmalus fürs Verbannen<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#noDebuffForBanishing" aria-label="Link zu diesem Tweak: Kein Stimmungsmalus fürs Verbannen">#</a></div><div><p>Kolonisten, Gefangene oder gebundene Tiere zu verbannen und Leute abzuweisen, die sich anschließen wollen, drückt nicht mehr dauerhaft auf die Stimmung.</p>
+</div></li>
+<li class="tweak" id="endlessRecreation"><div class="name">Endlose Entspannung<a class="anchor" href="#endlessRecreation" aria-label="Link zu diesem Tweak: Endlose Entspannung">#</a></div><div><p>Untätige Kolonisten entspannen sich, statt herumzulaufen. Die Entspannung steigt nur bis etwa 88 % und wird nie voll, sodass Kolonisten in ihrer Freizeit weiter nach Entspannung suchen.</p>
+</div></li>
+<li class="tweak" id="dontGenerateRelations"><div class="name">Keine zufällige Verwandtschaft<a class="anchor" href="#dontGenerateRelations" aria-label="Link zu diesem Tweak: Keine zufällige Verwandtschaft">#</a></div><div><p>Neue Personen bekommen keine zufälligen Verwandten oder anderen Beziehungen mehr zu bestehenden Personen. Beziehungen aus anderen Quellen, etwa durch Geburten, bleiben unberührt.</p>
+</div></li>
+<li class="tweak" id="considerateRomance"><div class="name">Rücksichtsvolles Umwerben<a class="anchor" href="#considerateRomance" aria-label="Link zu diesem Tweak: Rücksichtsvolles Umwerben">#</a></div><div><p>Kolonisten umwerben von sich aus niemanden mehr, wenn einer der beiden mit seinem Partner glücklich ist (Meinung ab 25), wenn sie in den letzten 10 Tagen von irgendwem abgewiesen wurden oder wenn die andere Person gerade einen Zusammenbruch hat. Wem die eigene Ideologie weitere Partner erlaubt, der bleibt offen dafür. Du kannst Umwerbungsversuche weiterhin anordnen.</p>
+</div></li>
+<li class="tweak" id="orientationMatters"><div class="name">Orientierung zählt in Beziehungen<a class="anchor" href="#orientationMatters" aria-label="Link zu diesem Tweak: Orientierung zählt in Beziehungen">#</a></div><div><p>Passt das Geschlecht des Partners nicht zur Orientierung einer Person, trennt sie sich doppelt so oft, macht nie einen Heiratsantrag und lehnt jeden ab. Solche Paare sind selten, wenn nicht andere Mods sie entstehen lassen.</p>
+</div></li>
+<li class="tweak" id="coldPsychopaths"><div class="name">Gefühlskalte Psychopathen<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#coldPsychopaths" aria-label="Link zu diesem Tweak: Gefühlskalte Psychopathen">#</a></div><div><p>Psychopathen lässt ihr Liebesleben kalt (Abfuhren, Trennungen, Affären, aber auch Flitterwochen), ebenso der Tod von Verwandten, Partnern, Freunden, Rivalen und gebundenen Tieren. Das gilt für ihre Stimmung und für ihre Meinung von anderen.</p>
+</div></li>
+<li class="tweak" id="dontPackFood"><div class="name">Kein Essen einpacken<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#dontPackFood" aria-label="Link zu diesem Tweak: Kein Essen einpacken">#</a></div><div><p>Kolonisten stecken keine Mahlzeiten mehr ins Inventar, um sie mitzunehmen.</p>
+</div></li>
+<li class="tweak" id="insultingSpreeNerf"><div class="name">Mildere Beleidigungstouren<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#insultingSpreeNerf" aria-label="Link zu diesem Tweak: Mildere Beleidigungstouren">#</a></div><div><p>Beleidigungstouren zählen als schwere statt leichte Zusammenbrüche und kommen so erst bei schlechterer Stimmung vor. Unter den schweren Zusammenbrüchen sind sie außerdem seltener und enden früher (nach 1 bis 8 Stunden statt 10 bis 18).</p>
+</div></li>
+<li class="tweak" id="lowerPrisonerExpectations"><div class="name">Niedrigere Erwartungen von Gefangenen<a class="anchor" href="#lowerPrisonerExpectations" aria-label="Link zu diesem Tweak: Niedrigere Erwartungen von Gefangenen">#</a></div><div><p>Gefangene haben höchstens niedrige Erwartungen, egal wie reich deine Kolonie ist.</p>
+</div></li>
+<li class="tweak" id="skilledStonecutting"><div class="name">Geschickte Steinbearbeitung<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#skilledStonecutting" aria-label="Link zu diesem Tweak: Geschickte Steinbearbeitung">#</a></div><div><p>Steinblöcke zu schneiden trainiert Handwerk, und geschickte Handwerker schneiden schneller.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="Apparel">
+<h3>Kleidung</h3>
+<ul class="tweaks">
+<li class="tweak" id="renderHairOverClothing"><div class="name">Haare über der Kleidung zeichnen<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#renderHairOverClothing" aria-label="Link zu diesem Tweak: Haare über der Kleidung zeichnen">#</a></div><div><p>Von hinten gesehen liegen lange Haare über Oberbekleidung wie Staubmantel und Parka, statt darunter zu verschwinden.</p>
+</div></li>
+<li class="tweak" id="wearMasksWithHats"><div class="name">Masken mit Hüten tragen<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#wearMasksWithHats" aria-label="Link zu diesem Tweak: Masken mit Hüten tragen">#</a></div><div><p>Masken (Gasmaske, Kriegsmaske, Stoffmaske …) lassen sich zusammen mit einem Hut oder Helm tragen.</p>
+</div></li>
+</ul>
+</section>
+</section>
+<section class="group" id="Behavior">
+<h2>Verhalten</h2>
+<p>Tweaks dafür, was deine Kolonisten von sich aus tun: Putzen, Arbeiten, Essen und Entspannen.</p>
+<section class="section" id="Cleaning">
+<h3>Putzen</h3>
+<ul class="tweaks">
+<li class="tweak" id="cleanBeforeWork"><div class="name">Vor der Arbeit putzen<a class="anchor" href="#cleanBeforeWork" aria-label="Link zu diesem Tweak: Vor der Arbeit putzen">#</a></div><div><p>Bevor Kolonisten einen Auftrag beginnen (auch Operationen), forschen, scannen oder sonst in einem Raum an einem Gebäude arbeiten, mit Gefangenen reden, einer Zeremonie zusehen oder sich an einem Gebäude entspannen, putzen sie den Raum. Auch eine Zelle putzen sie, nachdem sie Essen gebracht haben. Nur Schmutz im Heimatgebiet, nur wer im Arbeits-Tab zum Putzen eingeteilt ist, und nicht vor Bauarbeiten oder Befehlen, die du selbst gegeben hast.</p>
+</div></li>
+<li class="tweak" id="cleanBeforeEating"><div class="name">Vor dem Essen und Beisammensein putzen<a class="anchor" href="#cleanBeforeEating" aria-label="Link zu diesem Tweak: Vor dem Essen und Beisammensein putzen">#</a></div><div><p>Bevor Kolonisten sich zum Essen hinsetzen oder an einem Treffpunkt entspannen, holen sie ihr Essen oder Getränk und putzen dann den Raum. Wer sehr hungrig ist, isst zuerst.</p>
+<ul class="options">
+<li><b>Schmutz vor Arbeit oder Essen</b> <span class="range">(1–30 oder unbegrenzt, Standard 10)</span><br>So viel Schmutz wird höchstens auf einmal geputzt.</li>
+</ul>
+</div></li>
+<li class="tweak" id="cleanWhileCrafting"><div class="name">Zwischen Holen und Herstellen putzen<a class="anchor" href="#cleanWhileCrafting" aria-label="Link zu diesem Tweak: Zwischen Holen und Herstellen putzen">#</a></div><div><p>Kolonisten holen erst die Zutaten für einen Auftrag und putzen dann rund um die Werkbank, direkt bevor sie mit dem Herstellen beginnen. Bei Aufträgen ersetzt das „Vor der Arbeit putzen“.</p>
+<ul class="options">
+<li><b>Schmutz vor dem Herstellen</b> <span class="range">(1–30 oder unbegrenzt, Standard 10)</span><br>So viel Schmutz wird höchstens auf einmal geputzt.</li>
+</ul>
+</div></li>
+<li class="tweak" id="cleanPerBench"><div class="name">Putz-Schalter an Werkbänken<a class="anchor" href="#cleanPerBench" aria-label="Link zu diesem Tweak: Putz-Schalter an Werkbänken">#</a></div><div><p>Jede Werkbank bekommt einen Schalter, mit dem du das Putzen für ihre Aufträge abschaltest, zum Beispiel am Schlachttisch.</p>
+</div></li>
+<li class="tweak" id="cleanAfterTending"><div class="name">Nach dem Behandeln putzen<a class="anchor" href="#cleanAfterTending" aria-label="Link zu diesem Tweak: Nach dem Behandeln putzen">#</a></div><div><p>Nach dem Behandeln putzt der Arzt den Raum, außer jemand anderes muss noch behandelt werden oder du hast die Behandlung selbst befohlen.</p>
+<ul class="options">
+<li><b>Schmutz nach dem Behandeln</b> <span class="range">(1–30 oder unbegrenzt, Standard 10)</span><br>So viel Schmutz wird höchstens auf einmal geputzt.</li>
+</ul>
+</div></li>
+<li class="tweak" id="skipSnowClearing"><div class="name">Kein Räumen bei Schneefall<a class="anchor" href="#skipSnowClearing" aria-label="Link zu diesem Tweak: Kein Räumen bei Schneefall">#</a></div><div><p>Kolonisten räumen keinen Schnee oder Sand, solange es schneit oder regnet oder ein Sandsturm tobt. Du kannst es weiterhin befehlen.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="WorkAndHauling">
+<h3>Arbeit und Tragen</h3>
+<ul class="tweaks">
+<li class="tweak" id="gatherIngredients"><div class="name">Erst alle Zutaten einsammeln<a class="anchor" href="#gatherIngredients" aria-label="Link zu diesem Tweak: Erst alle Zutaten einsammeln">#</a></div><div><p>Bei Aufträgen mit mehreren Zutaten stecken Kolonisten in einer Runde alle ins Inventar, statt mit jeder einzeln zur Werkbank zu laufen. Wird die Arbeit unterbrochen, legen sie die Zutaten ab.</p>
+<ul class="options">
+<li><b>Tragkraft beachten</b><br>Nur so viele Zutaten ins Inventar stecken, wie der Kolonist tragen kann, ohne langsamer zu werden. Der Rest wird wie gewohnt geholt.</li>
+</ul>
+</div></li>
+<li class="tweak" id="haulIngredientsFirst"><div class="name">Zutaten zuerst ins Lager<a class="anchor" href="#haulIngredientsFirst" aria-label="Link zu diesem Tweak: Zutaten zuerst ins Lager">#</a></div><div><p>Liegt eine Zutat außerhalb des Raums der Werkbank herum und wird nur ein Teil des Stapels gebraucht, tragen Kolonisten erst den ganzen Stapel ins Lager, wenn es näher ist als die Werkbank. Nur wer tragen kann.</p>
+</div></li>
+<li class="tweak" id="sensibleDetours"><div class="name">Sinnvolle Umwege<a class="anchor" href="#sensibleDetours" aria-label="Link zu diesem Tweak: Sinnvolle Umwege">#</a></div><div><p>Auf dem Weg zur Arbeit tragen Kolonisten manchmal etwas weg, das am Weg liegt. Bei Aufträgen misst das Spiel dafür den Weg zur Werkbank, obwohl sie erst zu den Zutaten laufen. Hiermit misst es den Weg zur ersten Zutat.</p>
+</div></li>
+<li class="tweak" id="spoilingIngredientsFirst"><div class="name">Verderbliche Zutaten zuerst<a class="anchor" href="#spoilingIngredientsFirst" aria-label="Link zu diesem Tweak: Verderbliche Zutaten zuerst">#</a></div><div><p>Bei Aufträgen nehmen Kolonisten die Zutaten, die am ehesten verderben, und unter gefrorenen die ältesten. Das gilt für die Zutaten, die das Spiel in der Nähe der Werkbank findet, und für alles im selben Lager. Es sucht nicht die ganze Karte nach älteren ab.</p>
+</div></li>
+<li class="tweak" id="fullIngredientList"><div class="name">Vollständige Zutatenliste<a class="anchor" href="#fullIngredientList" aria-label="Link zu diesem Tweak: Vollständige Zutatenliste">#</a></div><div><p>Wo in der Beschreibung eines Rezepts nur allgemein von Zutaten die Rede ist, steht jetzt alles, was sich verwenden lässt.</p>
+</div></li>
+<li class="tweak" id="unloadButton"><div class="name">Knopf zum Ausladen im Inventar<a class="anchor" href="#unloadButton" aria-label="Link zu diesem Tweak: Knopf zum Ausladen im Inventar">#</a></div><div><p>Gegenstände im Inventar, Kleidung und Waffen eines Kolonisten bekommen im Ausrüstungs-Tab einen Knopf. Der Kolonist bringt den Gegenstand dann ins Lager oder legt ihn ab, wenn kein Platz ist. Ein zweiter Klick bricht ab.</p>
+</div></li>
+<li class="tweak" id="putBackInInventory"><div class="name">Gegenstände zurück ins Inventar<a class="anchor" href="#putBackInInventory" aria-label="Link zu diesem Tweak: Gegenstände zurück ins Inventar">#</a></div><div><p>Werden Kolonisten unterbrochen, während sie etwas aus ihrem Inventar benutzen, etwa eine Mahlzeit oder Medizin, stecken sie es zurück, statt es fallen zu lassen.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="FoodAndDrugs">
+<h3>Essen und Drogen</h3>
+<ul class="tweaks">
+<li class="tweak" id="spoilingMealsFirst"><div class="name">Verderbliches Essen zuerst<a class="anchor" href="#spoilingMealsFirst" aria-label="Link zu diesem Tweak: Verderbliches Essen zuerst">#</a></div><div><p>Je eher Essen verdirbt, desto lieber nehmen Kolonisten es. Eine bessere Mahlzeit zählt weiterhin mehr.</p>
+</div></li>
+<li class="tweak" id="rightAmountOfSweets"><div class="name">Naschen in Maßen<a class="anchor" href="#rightAmountOfSweets" aria-label="Link zu diesem Tweak: Naschen in Maßen">#</a></div><div><p>Wer zur Entspannung isst, zum Beispiel Schokolade, nimmt nur so viel, wie noch in den Magen passt.</p>
+</div></li>
+<li class="tweak" id="packFoodSooner"><div class="name">Früher Essen einpacken<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#packFoodSooner" aria-label="Link zu diesem Tweak: Früher Essen einpacken">#</a></div><div><p>Kolonisten packen schon ab 30 % Sättigung eine Mahlzeit ein statt erst ab 60 %. Wirkt nicht zusammen mit „Kein Essen einpacken“.</p>
+</div></li>
+<li class="tweak" id="feedAnimalsHay"><div class="name">Heu zum Zähmen und Trainieren<a class="anchor" href="#feedAnimalsHay" aria-label="Link zu diesem Tweak: Heu zum Zähmen und Trainieren">#</a></div><div><p>Kolonisten nehmen zum Zähmen und Trainieren auch Heu, wenn das Tier es frisst, und verfüttern möglichst kein Essen für Menschen.</p>
+</div></li>
+<li class="tweak" id="treatsForPatients"><div class="name">Leckereien für Patienten<a class="anchor" href="#treatsForPatients" aria-label="Link zu diesem Tweak: Leckereien für Patienten">#</a></div><div><p>Wer einen Patienten besucht, zur Entspannung oder als Arbeit eines Arztes, bringt etwas zum Naschen oder eine Droge mit, falls vorhanden. Drogen nur, wenn die Drogenrichtlinie des Patienten sie zur Entspannung erlaubt.</p>
+</div></li>
+<li class="tweak" id="drugsByPotentialMood"><div class="name">Drogenrichtlinien schauen voraus<a class="anchor" href="#drugsByPotentialMood" aria-label="Link zu diesem Tweak: Drogenrichtlinien schauen voraus">#</a></div><div><p>Eine Droge, die nur unterhalb einer bestimmten Stimmung genommen werden soll, wird nicht genommen, wenn die Stimmung ohnehin gerade darüber steigt.</p>
+</div></li>
+<li class="tweak" id="anyDrugFromInventory"><div class="name">Jede Droge aus dem Inventar nehmen<a class="anchor" href="#anyDrugFromInventory" aria-label="Link zu diesem Tweak: Jede Droge aus dem Inventar nehmen">#</a></div><div><p>Der Knopf zum Einnehmen im Inventar erscheint auch bei Drogen, die der Kolonist ablehnen würde, etwa bei Abstinenzlern. Das kann auf die Stimmung schlagen.</p>
+</div></li>
+<li class="tweak" id="randomIngredients"><div class="name">Zufällige Zutaten in fremden Mahlzeiten<a class="anchor" href="#randomIngredients" aria-label="Link zu diesem Tweak: Zufällige Zutaten in fremden Mahlzeiten">#</a></div><div><p>Mahlzeiten von Händlern, Besuchern, Angreifern und aus Quests enthalten gewöhnliche Zutaten statt gar keiner. Nie Menschen- oder Insektenfleisch oder Pilze, aber es kann Fleisch sein.</p>
+</div></li>
+<li class="tweak" id="insectMeatIsNormal"><div class="name">Insektenfleisch stapelt<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#insectMeatIsNormal" aria-label="Link zu diesem Tweak: Insektenfleisch stapelt">#</a></div><div><p>Mahlzeiten mit Insektenfleisch lassen sich mit anderen Mahlzeiten stapeln. Was die Ideologie von Insektenfleisch hält, ändert sich nicht.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="Leisure">
+<h3>Freizeit</h3>
+<ul class="tweaks">
+<li class="tweak" id="socialRelaxEconomy"><div class="name">Rechtzeitig austrinken<a class="anchor" href="#socialRelaxEconomy" aria-label="Link zu diesem Tweak: Rechtzeitig austrinken">#</a></div><div><p>Wer sich mit einem Getränk entspannt, trinkt es aus, sobald es für den Rest der Entspannung reicht, statt sitzen zu bleiben, bis sie auch ohne das Getränk voll ist.</p>
+</div></li>
+<li class="tweak" id="meditationEconomy"><div class="name">Nur so lange wie nötig meditieren<a class="anchor" href="#meditationEconomy" aria-label="Link zu diesem Tweak: Nur so lange wie nötig meditieren">#</a></div><div><p>Wer in der Freizeit meditiert, hört auf, sobald der gewünschte Psyfokus erreicht ist und es keine Entspannung mehr bringt. Gilt nicht für Stunden, die im Zeitplan für Meditation vorgesehen sind.</p>
+</div></li>
+<li class="tweak" id="outdoorRecreation"><div class="name">Entspannung im Freien<a class="anchor" href="#outdoorRecreation" aria-label="Link zu diesem Tweak: Entspannung im Freien">#</a></div><div><p>Wer zu lange drinnen war, sucht zuerst Entspannung im Freien, wenn das Wetter passt.</p>
+</div></li>
+<li class="tweak" id="otherNeedsDuringRecreation"><div class="name">Anderes in der Entspannungszeit<a class="anchor" href="#otherNeedsDuringRecreation" aria-label="Link zu diesem Tweak: Anderes in der Entspannungszeit">#</a></div><div><p>Ist die Entspannung voll, macht der Kolonist etwas anderes, bis sie auf 80 % gesunken ist, statt sich alle paar Minuten wieder zu entspannen. Wacht er zu früh auf und ist sie noch nicht voll, entspannt er sich vor der Arbeit. Wirkt nicht zusammen mit „Endlose Entspannung“.</p>
+</div></li>
+<li class="tweak" id="moodRecoversAsleep"><div class="name">Stimmung erholt sich im Schlaf<a class="anchor" href="#moodRecoversAsleep" aria-label="Link zu diesem Tweak: Stimmung erholt sich im Schlaf">#</a></div><div><p>Normalerweise ändert sich die Stimmung im Schlaf nicht. Hiermit steigt eine Stimmung unter 50 % pro Stunde Schlaf um 2 %, aber nicht höher, als die aktuellen Gedanken es zulassen.</p>
+</div></li>
+<li class="tweak" id="wanderSheltered"><div class="name">Bei schlechtem Wetter drinnen bleiben<a class="anchor" href="#wanderSheltered" aria-label="Link zu diesem Tweak: Bei schlechtem Wetter drinnen bleiben">#</a></div><div><p>Untätige Kolonisten bleiben unter einem Dach, wenn es regnet, zu heiß oder zu kalt ist oder etwas Schädliches in der Luft liegt. Deine Tiere tun das bei giftigem Fallout und im Vakuum.</p>
+</div></li>
+<li class="tweak" id="wanderPolitely"><div class="name">Fremde Zimmer meiden<a class="anchor" href="#wanderPolitely" aria-label="Link zu diesem Tweak: Fremde Zimmer meiden">#</a></div><div><p>Untätige Kolonisten, Gäste und zahme Tiere schlendern nicht in fremde Schlafzimmer, Gefängniszellen, Krankenstationen, Kühlräume oder Eindämmungszellen.</p>
+</div></li>
+</ul>
+</section>
+</section>
+<section class="group" id="World">
+<h2>Welt</h2>
+<p>Tweaks für Pflanzen, den Erzähler, Überfälle, Händler und Quests.</p>
+<section class="section" id="PlantsAndTrees">
+<h3>Pflanzen und Bäume</h3>
+<ul class="tweaks">
+<li class="tweak" id="tidyCropTextures"><div class="name">Ordentliche Felder<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#tidyCropTextures" aria-label="Link zu diesem Tweak: Ordentliche Felder">#</a></div><div><p>Reis und Heugras zeigen eine Pflanze pro Feld statt bis zu vier, damit Felder ordentlich aussehen.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="StorytellerAndQuests">
+<h3>Erzähler und Quests</h3>
+<ul class="tweaks">
+<li class="tweak" id="randyFixes"><div class="name">Mehr Händler und Besucher bei Randy<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#randyFixes" aria-label="Link zu diesem Tweak: Mehr Händler und Besucher bei Randy">#</a></div><div><p>Randy Random schickt auch regelmäßig Handelskarawanen, Besucher, Reisende und Orbitalhändler, wie Cassandra und Phoebe.</p>
+</div></li>
+<li class="tweak" id="betterQuestRewards"><div class="name">Abwechslungsreichere Questbelohnungen<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#betterQuestRewards" aria-label="Link zu diesem Tweak: Abwechslungsreichere Questbelohnungen">#</a></div><div><p>Große Gegenstandsbelohnungen können auch Teufelsgarn, Hypergewebe, Syngarn, Jade, gutes Leder oder Wolle oder Obsidian (Odyssey) sein, nicht nur Gold, Plastahl und Uran.</p>
+</div></li>
+<li class="tweak" id="incidentPawnStats"><div class="name">Angebotene Personen zeigen<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#incidentPawnStats" aria-label="Link zu diesem Tweak: Angebotene Personen zeigen">#</a></div><div><p>Quests, die eine Person anbieten (Flüchtlinge, Gefangene, die sich anschließen wollen ...), zeigen deren Details. So weißt du, wen du bekommst.</p>
+</div></li>
+<li class="tweak" id="infestationBlockingFloors"><div class="name">Böden gegen Insektenplagen<a class="anchor" href="#infestationBlockingFloors" aria-label="Link zu diesem Tweak: Böden gegen Insektenplagen">#</a></div><div><p>Insektenplagen beginnen nicht auf Böden aus Stein oder Metall (Fliesen, Steinplatten, Fliesen aus Stahl, Beton ...). Insektenkolonien aus einer Insektenplage in der Nähe können sich trotzdem darauf ausbreiten.</p>
+</div></li>
+<li class="tweak" id="orbitalTraderAlert"><div class="name">Hinweis auf Orbitalhändler<a class="anchor" href="#orbitalTraderAlert" aria-label="Link zu diesem Tweak: Hinweis auf Orbitalhändler">#</a></div><div><p>Ein Hinweis erscheint, solange ein Orbitalhändler in Reichweite einer Karte mit betriebsbereiter Funkanlage ist.</p>
+</div></li>
+<li class="tweak" id="traderPawnAlert"><div class="name">Hinweis auf Händler<a class="anchor" href="#traderPawnAlert" aria-label="Link zu diesem Tweak: Hinweis auf Händler">#</a></div><div><p>Ein Hinweis erscheint, solange ein Händler, mit dem du handeln kannst, auf einer deiner Karten ist. Ein Klick darauf springt zum Händler.</p>
+</div></li>
+<li class="tweak" id="dynamicPopulation"><div class="name">Koloniegröße<a class="anchor" href="#dynamicPopulation" aria-label="Link zu diesem Tweak: Koloniegröße">#</a></div><div><p>Legt fest, welche Koloniegröße der Erzähler anstrebt, für jeden Erzähler. Je größer die Werte, desto öfter kommen neue Leute dazu, bevor der Erzähler bremst. Gefangene, Sklaven und Kinder zählen nur teilweise.</p>
+<ul class="options">
+<li><b>Kritisch niedrig</b> <span class="range">(0–50, Standard 0)</span><br>Bis zu dieser Größe kommen so oft wie möglich neue Leute dazu. Im Grundspiel: 0.</li>
+<li><b>Niedrig</b> <span class="range">(1–60, Standard 1)</span><br>Im Grundspiel: 1.</li>
+<li><b>Typisch</b> <span class="range">(2–70, Standard 4)</span><br>Im Grundspiel: 4.</li>
+<li><b>Hoch</b> <span class="range">(3–80, Standard 7)</span><br>Im Grundspiel: 7.</li>
+<li><b>Kritisch hoch</b> <span class="range">(4–90, Standard 11)</span><br>Ab dieser Größe schickt der Erzähler keine neuen Leute mehr. Im Grundspiel: 11.</li>
+<li><b>Maximum</b> <span class="range">(5–100, Standard 20)</span><br>Bei dieser Größe arbeitet der Erzähler am stärksten gegen weiteres Wachstum. Im Grundspiel: 20.</li>
+</ul>
+</div></li>
+<li class="tweak" id="raidStrategies"><div class="name">Überfallstrategien<a class="anchor" href="#raidStrategies" aria-label="Link zu diesem Tweak: Überfallstrategien">#</a></div><div><p>Wähle, welche Strategien Angreifer nutzen dürfen. Eine Fraktion, die nur abgeschaltete Strategien nutzen könnte, überfällt dich nicht.</p>
+</div></li>
+</ul>
+</section>
+</section>
+<section class="group" id="DLCs">
+<h2>DLCs</h2>
+<p>Tweaks für die DLCs.</p>
+<section class="section" id="Royalty">
+<h3>Royalty</h3>
+<ul class="tweaks">
+<li class="tweak" id="gunlinksGiveMortarAccuracy"><div class="name">Gunlinks verbessern die Mörsergenauigkeit<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#gunlinksGiveMortarAccuracy" aria-label="Link zu diesem Tweak: Gunlinks verbessern die Mörsergenauigkeit">#</a></div><div><p>Ein Gunlink lässt auch Mörsergeschosse 7,5 % näher am Ziel einschlagen.</p>
+</div></li>
+<li class="tweak" id="animaGrassNeverDies"><div class="name">Animagras stirbt nie<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#animaGrassNeverDies" aria-label="Link zu diesem Tweak: Animagras stirbt nie">#</a></div><div><p>Animagras stirbt nicht mehr an Altersschwäche.</p>
+</div></li>
+<li class="tweak" id="meditationNoArtificialBuildings"><div class="name">Meditation ignoriert Gebäude in der Nähe<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#meditationNoArtificialBuildings" aria-label="Link zu diesem Tweak: Meditation ignoriert Gebäude in der Nähe">#</a></div><div><p>Gebäude in der Nähe von Animabaum, Naturschreinen und Animussteinen schwächen deren Meditationsfokus nicht mehr und bremsen kein Animagras.</p>
+</div></li>
+<li class="tweak" id="replantableAnima"><div class="name">Umpflanzbare Animabäume<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#replantableAnima" aria-label="Link zu diesem Tweak: Umpflanzbare Animabäume">#</a></div><div><p>Animabäume lassen sich wie andere Bäume ausgraben und umpflanzen.</p>
+</div></li>
+<li class="tweak" id="noBackstoryLimits"><div class="name">Keine Hintergrund-Grenzen beim Meditieren<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#noBackstoryLimits" aria-label="Link zu diesem Tweak: Keine Hintergrund-Grenzen beim Meditieren">#</a></div><div><p>Jede Person kann die Meditationsfokustypen natürlich und künstlerisch nutzen, egal welche Hintergrundgeschichte sie hat.</p>
+</div></li>
+<li class="tweak" id="waitThisIsBetter"><div class="name">Höhere königliche Kleidung reicht für niedrigere Titel<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#waitThisIsBetter" aria-label="Link zu diesem Tweak: Höhere königliche Kleidung reicht für niedrigere Titel">#</a></div><div><p>Königliche Kleidung, die ein Titel verlangt, genügt auch jedem niedrigeren Titel. Die Kleidung eines Barons reicht also auch einem Ritter. Wirkt auch bei Kleidung aus Mods, die die Tags des Grundspiels nutzt.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="Ideology">
+<h3>Ideology</h3>
+<ul class="tweaks">
+<li class="tweak" id="allRolesAreCapable"><div class="name">Alle Rollen sind arbeitsfähig<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#allRolesAreCapable" aria-label="Link zu diesem Tweak: Alle Rollen sind arbeitsfähig">#</a></div><div><p>Rollen einer Ideologie hindern ihre Träger nicht mehr an anderen Arbeiten, und Fernkampf- und Nahkampfspezialisten dürfen jede Waffe benutzen.</p>
+</div></li>
+<li class="tweak" id="artistsAreProductionSpecialists"><div class="name">Künstler als Produktionsspezialisten<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#artistsAreProductionSpecialists" aria-label="Link zu diesem Tweak: Künstler als Produktionsspezialisten">#</a></div><div><p>Auch eine Kunst-Fertigkeit von 6 qualifiziert für die Rolle des Produktionsspezialisten.</p>
+</div></li>
+<li class="tweak" id="gauranlenNoArtificialBuildings"><div class="name">Gauralanbäume ignorieren Gebäude in der Nähe<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#gauranlenNoArtificialBuildings" aria-label="Link zu diesem Tweak: Gauralanbäume ignorieren Gebäude in der Nähe">#</a></div><div><p>Gebäude in der Nähe eines Gauralanbaums schwächen seine Verbindung nicht mehr.</p>
+</div></li>
+<li class="tweak" id="replantableGauranlen"><div class="name">Umpflanzbare Gauralanbäume<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#replantableGauranlen" aria-label="Link zu diesem Tweak: Umpflanzbare Gauralanbäume">#</a></div><div><p>Gauralanbäume lassen sich wie andere Bäume ausgraben und umpflanzen.</p>
+</div></li>
+<li class="tweak" id="unlockedIdeologyBuildings"><div class="name">Freigeschaltete Gebäude der Ideologie<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#unlockedIdeologyBuildings" aria-label="Link zu diesem Tweak: Freigeschaltete Gebäude der Ideologie">#</a></div><div><p>Gebäude, Böden und Kleidung, die eine Glaubensgrundlage oder ein Gebot brauchen (Altäre, Ideogramme, Plattenbetten, Schlafbeschleuniger, Augenbinden, Böden der Ideologie ...), kann jede Kolonie bauen und herstellen.</p>
+</div></li>
+<li class="tweak" id="disableDesiredApparel"><div class="name">Keine gewünschte Kleidung<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#disableDesiredApparel" aria-label="Link zu diesem Tweak: Keine gewünschte Kleidung">#</a></div><div><p>Neue Ideologien bekommen von ihren Glaubensgrundlagen keine zufällige gewünschte Kleidung mehr, also Kleidung, die ihre Anhänger tragen wollen.</p>
+</div></li>
+<li class="tweak" id="slaveStrapsForNudists"><div class="name">Sklavenkörpergurte für Nudisten<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#slaveStrapsForNudists" aria-label="Link zu diesem Tweak: Sklavenkörpergurte für Nudisten">#</a></div><div><p>Sklavenkörpergurte zählen nicht als Kleidung, Nudisten bleiben damit also zufrieden.</p>
+</div></li>
+<li class="tweak" id="noMemeLimit"><div class="name">Keine Grenze für Glaubensgrundlagen<a class="anchor" href="#noMemeLimit" aria-label="Link zu diesem Tweak: Keine Grenze für Glaubensgrundlagen">#</a></div><div><p>Ideologien können beliebig viele Glaubensgrundlagen haben statt höchstens vier. Fließende Ideologien behalten ihre Grenzen.</p>
+</div></li>
+<li class="tweak" id="youLookFine"><div class="name">Du siehst gut aus!<a class="anchor" href="#youLookFine" aria-label="Link zu diesem Tweak: Du siehst gut aus!">#</a></div><div><p>Kolonisten gehen nicht mehr von selbst zur Styling-Station, um ihr Aussehen zu ändern. Schicken kannst du sie weiterhin.</p>
+</div></li>
+<li class="tweak" id="properSuppression"><div class="name">Wirksame Unterdrückung<a class="anchor" href="#properSuppression" aria-label="Link zu diesem Tweak: Wirksame Unterdrückung">#</a></div><div><p>Sklaven, deren Unterdrückung die Schwelle unten erreicht, beginnen keinen Sklavenaufstand und schließen sich keinem an.</p>
+<ul class="options">
+<li><b>Unterdrückungsschwelle</b> <span class="range">(10 %–100 %, Standard 50 %)</span><br>Ab dieser Unterdrückung gilt ein Sklave als unterdrückt.</li>
+</ul>
+</div></li>
+</ul>
+</section>
+<section class="section" id="Biotech">
+<h3>Biotech</h3>
+<ul class="tweaks">
+<li class="tweak" id="largerGeneBanks"><div class="name">Größere Genbanken<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#largerGeneBanks" aria-label="Link zu diesem Tweak: Größere Genbanken">#</a></div><div><p>Genbanken fassen mehr Genpakete.</p>
+<ul class="options">
+<li><b>Genpakete pro Genbank</b> <span class="range">(5–40, Standard 8)</span><br>Im Grundspiel sind es 4.</li>
+</ul>
+</div></li>
+<li class="tweak" id="poluxNoArtificialBuildings"><div class="name">Poluxbäume ignorieren Gebäude in der Nähe<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#poluxNoArtificialBuildings" aria-label="Link zu diesem Tweak: Poluxbäume ignorieren Gebäude in der Nähe">#</a></div><div><p>Poluxbäume nehmen auch mit Gebäuden in der Nähe weiter Verschmutzung auf.</p>
+</div></li>
+<li class="tweak" id="replantablePolux"><div class="name">Umpflanzbare Poluxbäume<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#replantablePolux" aria-label="Link zu diesem Tweak: Umpflanzbare Poluxbäume">#</a></div><div><p>Poluxbäume lassen sich wie andere Bäume ausgraben und umpflanzen.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="Anomaly">
+<h3>Anomaly</h3>
+<ul class="tweaks">
+<li class="tweak" id="movableAnomalies"><div class="name">Bewegliche Anomalien<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#movableAnomalies" aria-label="Link zu diesem Tweak: Bewegliche Anomalien">#</a></div><div><p>Der Monolith der Leere und die verzerrten Obelisken lassen sich in Besitz nehmen, demontieren, woanders wieder aufbauen und auf einem Gravschiff mitnehmen.</p>
+</div></li>
+<li class="tweak" id="replantableHarbinger"><div class="name">Umpflanzbare Heroldbäume<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#replantableHarbinger" aria-label="Link zu diesem Tweak: Umpflanzbare Heroldbäume">#</a></div><div><p>Heroldbäume lassen sich wie andere Bäume ausgraben und umpflanzen.</p>
+</div></li>
+<li class="tweak" id="filthVanishesAnomaly"><div class="name">Schmutz verschwindet: auch graues Fleisch und Wiedergänger-Schmutz<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#filthVanishesAnomaly" aria-label="Link zu diesem Tweak: Schmutz verschwindet: auch graues Fleisch und Wiedergänger-Schmutz">#</a></div><div><p>Regen wäscht auch graues Fleisch und den Schmutz von Wiedergängern weg. Wird nur angezeigt und angewendet, solange „Schmutz verschwindet mit Regen und Zeit“ an ist.</p>
+</div></li>
+</ul>
+</section>
+<section class="section" id="Odyssey">
+<h3>Odyssey</h3>
+<ul class="tweaks">
+<li class="tweak" id="replantableArchean"><div class="name">Umpflanzbare Archebäume<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#replantableArchean" aria-label="Link zu diesem Tweak: Umpflanzbare Archebäume">#</a></div><div><p>Archebäume lassen sich wie andere Bäume ausgraben und umpflanzen.</p>
+</div></li>
+<li class="tweak" id="cheapGravAnchors"><div class="name">Günstige Gravanker<span class="star" aria-hidden="true">*</span><span class="sr"> (braucht einen Neustart)</span><a class="anchor" href="#cheapGravAnchors" aria-label="Link zu diesem Tweak: Günstige Gravanker">#</a></div><div><p>Ein Gravanker kostet 100 Stahl statt Plastahl, Gravlitplatten und Hightech-Bauteilen.</p>
+</div></li>
+</ul>
+</section>
+</section>
+<section class="more" id="compatibility">
+<h2>Kompatibilität</h2>
+<ul><li>RimWorld 1.7</li><li>Benötigt <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077">Harmony</a></li><li>Kann in bestehenden Spielständen hinzugefügt oder entfernt werden</li><li>Inspiriert von diesen Mods. Schalte denselben Tweak nicht doppelt ein: <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492">FrozenSnowFox Tweaks</a> von FrozenSnowFox, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414">Tweaks Galore</a> von Neronix17, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716">Endless Recreation</a> von seobongzu, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702">Less Stupid Romance Attempt (Continued)</a> von Mlie, ursprünglich von Dazz Aephiex, <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193">Common Sense</a> von avilmask.</li></ul>
+</section>
+<section class="more" id="translations">
+<h2>Übersetzungen</h2>
+<ul><li>Englisch</li><li>Deutsch (von mir)</li></ul>
+<p>Übersetzungen in weitere Sprachen sind willkommen. Eröffne einfach einen Pull Request auf GitHub!</p>
+</section>
+<section class="more" id="contributing">
+<h2>Mitmachen</h2>
+<p>Fehlerberichte, Ideen und Pull Requests sind auf <a href="https://github.com/stotzem/KeitetsuTweaks">GitHub</a> willkommen, oder schreib einen Kommentar auf der <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3854556883">Workshop-Seite</a>.</p>
+</section>
+</main>
+</div>
+<footer><div class="wrap">keitetsu (stotzem) · Lizenz: MIT</div></footer>
+<script>
+{
+    const box = document.querySelector('.search'), input = document.getElementById('q');
+    const count = document.getElementById('count'), none = document.querySelector('.none');
+    const plain = text => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+    const tweaks = [...document.querySelectorAll('.tweak')].map(item => ({
+        item, text: plain(item.textContent + ' ' + item.closest('.section').querySelector('h3').textContent) }));
+    const filter = () => {
+        const words = plain(input.value).split(/\s+/).filter(Boolean);
+        let shown = 0;
+        for (const { item, text } of tweaks) {
+            item.hidden = !words.every(word => text.includes(word));
+            shown += !item.hidden;
+        }
+        for (const part of document.querySelectorAll('.section, .group')) {
+            part.hidden = !part.querySelector('.tweak:not([hidden])');
+        }
+        for (const part of document.querySelectorAll('.more')) {
+            part.hidden = words.length > 0;
+        }
+        for (const link of document.querySelectorAll('.contents a')) {
+            link.parentElement.hidden = document.getElementById(link.hash.slice(1)).hidden;
+        }
+        none.hidden = shown > 0;
+        count.textContent = shown + ' von ' + tweaks.length + ' Tweaks';
+    };
+    // Someone who follows a link to a tweak must see it, whatever has been typed.
+    addEventListener('hashchange', () => {
+        const target = document.getElementById(location.hash.slice(1));
+        if (target?.hidden) { input.value = ''; filter(); target.scrollIntoView(); }
+    });
+    // The other language opens at the same tweak.
+    for (const link of document.querySelectorAll('.lang a')) {
+        link.addEventListener('click', () => { link.hash = location.hash; });
+    }
+    input.addEventListener('input', filter);
+    box.hidden = false;
+    filter();
+}
+</script>
+</body>
+</html>
