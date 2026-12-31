@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+    Preview image of the mod.
+    To render it to About/Preview.png, install rsvg-convert (part of librsvg) and the font
+    "Noto Sans", then run this in the mod folder:
+        rsvg-convert -w 640 -h 360 -o About/Preview.png Preview.svg
+-->
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720">
+    <style>
+        .paper { fill: #6a3420; }
+        .block { fill: #452215; }
+        .tagline { fill: #f0a050; font: 500 38px "Noto Sans"; }
+        .title { fill: #ffffff; font: 900 94px "Noto Sans"; }
+        .label { fill: #eaf4fb; font: 500 34px "Noto Sans"; }
+        .line, .thin, .hidden, .axis, .frame { fill: none; stroke: #eaf4fb; stroke-width: 6; stroke-linejoin: round; stroke-linecap: round; }
+        .frame { stroke-width: 4; stroke-linejoin: miter; }
+        .thin { stroke-width: 3; opacity: 0.7; }
+        .hidden { stroke-dasharray: 18 14; opacity: 0.8; }
+        .axis { stroke-width: 3; stroke-dasharray: 26 10 6 10; opacity: 0.5; }
+    </style>
+    <defs>
+        <pattern id="fine" width="32" height="32" patternUnits="userSpaceOnUse">
+            <path d="M0,0 H32 M0,0 V32" stroke="#eaf4fb" stroke-width="3" opacity="0.1"/>
+        </pattern>
+        <pattern id="coarse" width="160" height="160" patternUnits="userSpaceOnUse">
+            <path d="M0,0 H160 M0,0 V160" stroke="#eaf4fb" stroke-width="6" opacity="0.1"/>
+        </pattern>
+    </defs>
+
+    <!-- Paper and title block: the same in every mod -->
+    <rect class="paper" width="1280" height="720"/>
+    <rect width="1280" height="720" fill="url(#fine)"/>
+    <rect width="1280" height="720" fill="url(#coarse)"/>
+    <rect class="block" x="24" y="510" width="1232" height="186"/>
+    <path class="frame" d="M24,24 H1256 V696 H24 Z M24,510 H1256 M985,510 V696"/>
+
+    <!-- Title: at most 890 px wide, reduce the font size of long names -->
+    <text class="title" x="60" y="622">keitetsu’s Tweaks</text>
+    <text class="tagline" x="62" y="676">Small gameplay tweaks</text>
+
+    <!-- Drawing: inside x 60-1220, y 50-485 -->
+    <g id="drawing">
+        <!-- Gear -->
+        <g transform="translate(430,268)">
+            <path class="line" d="M148,-25 185,-19 185,19 148,25 141,52 170,76 150,109 116,96 96,116 109,150 76,170 52,141 25,148 19,185 -19,185 -25,148 -52,141 -76,170 -109,150 -96,116 -116,96 -150,109 -170,76 -141,52 -148,25 -185,19 -185,-19 -148,-25 -141,-52 -170,-76 -150,-109 -116,-96 -96,-116 -109,-150 -76,-170 -52,-141 -25,-148 -19,-185 19,-185 25,-148 52,-141 76,-170 109,-150 96,-116 116,-96 150,-109 170,-76 141,-52 Z"/>
+            <circle class="line" r="62"/>
+            <circle class="thin" stroke-dasharray="14 14" r="112"/>
+            <path class="axis" d="M-225,0 H225 M0,-215 V205"/>
+        </g>
+        <!-- Sliders -->
+        <path class="line" d="M740,160 H980 M1032,160 H1120"/>
+        <circle class="line" cx="1006" cy="160" r="26"/>
+        <path class="thin" d="M740,196 v12 M816,196 v12 M892,196 v12 M968,196 v12 M1044,196 v12 M1120,196 v12"/>
+        <path class="line" d="M740,270 H809 M861,270 H1120"/>
+        <circle class="line" cx="835" cy="270" r="26"/>
+        <path class="thin" d="M740,306 v12 M816,306 v12 M892,306 v12 M968,306 v12 M1044,306 v12 M1120,306 v12"/>
+        <path class="line" d="M740,380 H904 M956,380 H1120"/>
+        <circle class="line" cx="930" cy="380" r="26"/>
+        <path class="thin" d="M740,416 v12 M816,416 v12 M892,416 v12 M968,416 v12 M1044,416 v12 M1120,416 v12"/>
+    </g>
+
+    <!-- Symbol: inside a circle with radius 66 -->
+    <g id="symbol" transform="translate(1120,603)">
+        <circle class="line" r="66"/>
+        <path class="line" stroke-width="5" d="M-38,-26 H7 M25,-26 H38"/>
+        <circle cx="16" cy="-26" r="9" fill="#eaf4fb"/>
+        <path class="line" stroke-width="5" d="M-38,0 H-29 M-11,0 H38"/>
+        <circle cx="-20" cy="0" r="9" fill="#eaf4fb"/>
+        <path class="line" stroke-width="5" d="M-38,26 H-1 M17,26 H38"/>
+        <circle cx="8" cy="26" r="9" fill="#eaf4fb"/>
+    </g>
+</svg>
