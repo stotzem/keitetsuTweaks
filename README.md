@@ -28,10 +28,10 @@ People, Behavior, World, DLCs); DLC sections only show up when the DLC is active
 | Odyssey | replantable archean trees, cheap grav anchors |
 
 The settings explain each tweak below its option. The same descriptions are on the
-[website](https://stotzem.github.io/KeitetsuTweaks/), which is generated from them (`docs/`, don't edit it by hand).
+[website](https://stotzem.github.io/keitetsuTweaks/), which is generated from them (`docs/`, don't edit it by hand).
 
 [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3854556883) ·
-[Source on GitHub](https://github.com/stotzem/KeitetsuTweaks)
+[Source on GitHub](https://github.com/stotzem/keitetsuTweaks)
 
 ## Known limitations
 
@@ -130,7 +130,7 @@ Adjust the Mods path if RimWorld is installed elsewhere.
 ## Contributing
 
 Bug reports, ideas and pull requests are welcome on
-[GitHub](https://github.com/stotzem/KeitetsuTweaks), or leave a comment on the Steam Workshop page.
+[GitHub](https://github.com/stotzem/keitetsuTweaks), or leave a comment on the Steam Workshop page.
 Translations into other languages are welcome too: add `Languages/<Language>/` and open a pull request.
 
 ## Credits and license

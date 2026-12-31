@@ -1,7 +1,7 @@
 Kleine Gameplay-Tweaks aus vielen verschiedenen Mods, gebündelt in einer eigenen, persönlichen Mod.
 Jeder Tweak ist anfangs aus und lässt sich in den Mod-Einstellungen einschalten oder anpassen.
 
-[url=https://stotzem.github.io/KeitetsuTweaks/de/][b]Alle Tweaks erklärt: die vollständige Liste mit Suche[/b][/url]
+[url=https://stotzem.github.io/keitetsuTweaks/de/][b]Alle Tweaks erklärt: die vollständige Liste mit Suche[/b][/url]
 
 [h2]Tweaks[/h2]
 [h3]Kolonie[/h3]
@@ -20,7 +20,7 @@ Mehr Händler und Besucher mit Randy, abwechslungsreichere Quest-Belohnungen, Hi
 [*][b]Anomaly:[/b] beweglicher Monolith der Leere und bewegliche Obelisken
 [*][b]Odyssey:[/b] günstige Gravanker, umpflanzbare Archebäume
 [/list]
-Das sind nur Beispiele: [url=https://stotzem.github.io/KeitetsuTweaks/de/]Die vollständige Liste[/url] zeigt jeden Tweak mit Beschreibung und Optionen.
+Das sind nur Beispiele: [url=https://stotzem.github.io/keitetsuTweaks/de/]Die vollständige Liste[/url] zeigt jeden Tweak mit Beschreibung und Optionen.
 
 [h2]Kompatibilität[/h2]
 [list]
@@ -40,8 +40,8 @@ Das sind nur Beispiele: [url=https://stotzem.github.io/KeitetsuTweaks/de/]Die vo
 Eröffne einfach einen Pull Request auf GitHub!
 
 [h2]Mitmachen[/h2]
-Fehlerberichte, Ideen und Pull Requests sind auf [url=https://github.com/stotzem/KeitetsuTweaks]GitHub[/url] willkommen, oder schreib unten einen Kommentar.
+Fehlerberichte, Ideen und Pull Requests sind auf [url=https://github.com/stotzem/keitetsuTweaks]GitHub[/url] willkommen, oder schreib unten einen Kommentar.
 
 Lizenz: MIT. Du darfst die Mod frei verwenden, verändern und weitergeben, solange du die Urheber nennst.
 
-[url=https://github.com/stotzem/KeitetsuTweaks]GitHub-Repository / Quellcode[/url]
+[url=https://github.com/stotzem/keitetsuTweaks]GitHub-Repository / Quellcode[/url]
