@@ -27,7 +27,8 @@ Das sind nur Beispiele: [url=https://stotzem.github.io/KeitetsuTweaks/de/]Die vo
 [*]RimWorld 1.7
 [*]Benötigt [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
 [*]Kann in bestehenden Spielständen hinzugefügt oder entfernt werden
-[*]Inspiriert von diesen Mods. Schalte denselben Tweak nicht doppelt ein: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] von FrozenSnowFox, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] von Neronix17, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] von seobongzu, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702]Less Stupid Romance Attempt (Continued)[/url] von Mlie, ursprünglich von Dazz Aephiex, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193]Common Sense[/url] von avilmask.
+[*]Nicht zusammen mit diesen Mods verwenden, ihre Funktionen sind als davon inspirierte Tweaks enthalten: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193]Common Sense[/url] von avilmask, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702]Less Stupid Romance Attempt (Continued)[/url] von Mlie, ursprünglich von Dazz Aephiex, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] von seobongzu
+[*]Außerdem inspiriert von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] von FrozenSnowFox und [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] von Neronix17. Du kannst sie zusammen verwenden, aber schalte denselben Tweak nicht doppelt ein.
 [/list]
 
 [h2]Übersetzungen[/h2]

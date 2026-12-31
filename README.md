@@ -38,10 +38,9 @@ The settings explain each tweak below its option. The same descriptions are on t
 - The tweaks only cover vanilla and DLC content, not items or buildings from other mods.
 - The increased facility range leaves the Anomaly containment buildings (inhibitors,
   harvesters) alone.
-- Don't turn on the same tweak here and in FrozenSnowFox Tweaks or Tweaks Galore, and don't
-  use endless recreation together with Endless Recreation, or the romance and psychopath tweaks
-  together with Less Stupid Romance Attempt, or the tweaks under Behavior together with Common
-  Sense.
+- Common Sense, Less Stupid Romance Attempt and Endless Recreation are marked as incompatible in
+  About.xml, because the tweaks here cover what they do.
+- Don't turn on the same tweak here and in FrozenSnowFox Tweaks or Tweaks Galore.
 - "Use spoiling ingredients first" only sorts the ingredients the game finds near the workbench
   and what is in the same storage; it doesn't search the whole map for older ones.
 - Tech traversal changes the tech level of the player faction def, which other mods may read
