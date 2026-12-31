@@ -9,6 +9,8 @@
     <KeitetsuTweaks_Group_Colony_Desc>Tweaks for your base: items, food, buildings, rooms and research.</KeitetsuTweaks_Group_Colony_Desc>
     <KeitetsuTweaks_Group_People>People</KeitetsuTweaks_Group_People>
     <KeitetsuTweaks_Group_People_Desc>Tweaks for your colonists and prisoners: their mood, needs, work and apparel.</KeitetsuTweaks_Group_People_Desc>
+    <KeitetsuTweaks_Group_Behavior>Behavior</KeitetsuTweaks_Group_Behavior>
+    <KeitetsuTweaks_Group_Behavior_Desc>Tweaks for what your colonists do on their own: cleaning, working, eating and relaxing.</KeitetsuTweaks_Group_Behavior_Desc>
     <KeitetsuTweaks_Group_World>World</KeitetsuTweaks_Group_World>
     <KeitetsuTweaks_Group_World_Desc>Tweaks for plants, the storyteller, raids, traders and quests.</KeitetsuTweaks_Group_World_Desc>
     <KeitetsuTweaks_Group_DLCs>DLCs</KeitetsuTweaks_Group_DLCs>
@@ -26,6 +28,14 @@
     <KeitetsuTweaks_Section_Colonists_Desc>Mood penalties, needs, relations, romance, mental breaks, prisoners and stonecutting.</KeitetsuTweaks_Section_Colonists_Desc>
     <KeitetsuTweaks_Section_Apparel>Apparel</KeitetsuTweaks_Section_Apparel>
     <KeitetsuTweaks_Section_Apparel_Desc>Which hair and headgear show up, and what can be worn together.</KeitetsuTweaks_Section_Apparel_Desc>
+    <KeitetsuTweaks_Section_Cleaning>Cleaning</KeitetsuTweaks_Section_Cleaning>
+    <KeitetsuTweaks_Section_Cleaning_Desc>When colonists clean on the side, and when they don't clear snow.</KeitetsuTweaks_Section_Cleaning_Desc>
+    <KeitetsuTweaks_Section_WorkAndHauling>Work and hauling</KeitetsuTweaks_Section_WorkAndHauling>
+    <KeitetsuTweaks_Section_WorkAndHauling_Desc>How colonists fetch ingredients for bills, and buttons and rules for the inventory.</KeitetsuTweaks_Section_WorkAndHauling_Desc>
+    <KeitetsuTweaks_Section_FoodAndDrugs>Food and drugs</KeitetsuTweaks_Section_FoodAndDrugs>
+    <KeitetsuTweaks_Section_FoodAndDrugs_Desc>What people and animals eat, which drugs colonists take, and what is in found meals.</KeitetsuTweaks_Section_FoodAndDrugs_Desc>
+    <KeitetsuTweaks_Section_Leisure>Leisure</KeitetsuTweaks_Section_Leisure>
+    <KeitetsuTweaks_Section_Leisure_Desc>Recreation, meditation, sleep and where idle colonists wander.</KeitetsuTweaks_Section_Leisure_Desc>
     <KeitetsuTweaks_Section_PlantsAndTrees>Plants and trees</KeitetsuTweaks_Section_PlantsAndTrees>
     <KeitetsuTweaks_Section_PlantsAndTrees_Desc>How crop fields look.</KeitetsuTweaks_Section_PlantsAndTrees_Desc>
     <KeitetsuTweaks_Section_StorytellerAndQuests>Storyteller and quests</KeitetsuTweaks_Section_StorytellerAndQuests>
@@ -134,6 +144,8 @@
     <KeitetsuTweaks_filthVanishes_Desc>Rain washes away all filth, and filth that would last 15 days or more vanishes after 14 to 15 days.</KeitetsuTweaks_filthVanishes_Desc>
     <KeitetsuTweaks_filthVanishesAnomaly>Filth vanishes: also gray flesh and revenant filth</KeitetsuTweaks_filthVanishesAnomaly>
     <KeitetsuTweaks_filthVanishesAnomaly_Desc>Rain also washes away gray flesh and revenant filth. Only shown and applied while "Filth vanishes with rain and time" is on.</KeitetsuTweaks_filthVanishesAnomaly_Desc>
+    <KeitetsuTweaks_fridgeRooms>Fridge as a room type</KeitetsuTweaks_fridgeRooms>
+    <KeitetsuTweaks_fridgeRooms_Desc>A storeroom with a cooler set below 10 °C is called "fridge" instead of "storeroom". Applies the next time the room changes.</KeitetsuTweaks_fridgeRooms_Desc>
 
     <!-- Colonists -->
     <KeitetsuTweaks_noDebuffForBanishing>No mood penalty for banishing</KeitetsuTweaks_noDebuffForBanishing>
@@ -172,6 +184,80 @@
     <KeitetsuTweaks_properSuppression_Desc>Slaves whose suppression is at or above the threshold below neither start nor join a slave rebellion.</KeitetsuTweaks_properSuppression_Desc>
     <KeitetsuTweaks_suppressionThreshold>Suppression threshold: {0}</KeitetsuTweaks_suppressionThreshold>
     <KeitetsuTweaks_suppressionThreshold_Desc>The suppression at which a slave counts as suppressed.</KeitetsuTweaks_suppressionThreshold_Desc>
+
+    <!-- Cleaning -->
+    <KeitetsuTweaks_cleanBeforeWork>Clean before work</KeitetsuTweaks_cleanBeforeWork>
+    <KeitetsuTweaks_cleanBeforeWork_Desc>Before colonists start a bill (surgeries too), research, scan or do other work at a building in a room, talk to a prisoner, watch a ceremony or have fun at a building, they clean the room. They also clean a cell after bringing food. Only filth in the home area, only colonists with cleaning turned on in the work tab, and not before construction work or orders you gave yourself.</KeitetsuTweaks_cleanBeforeWork_Desc>
+    <KeitetsuTweaks_cleanBeforeEating>Clean before eating and socializing</KeitetsuTweaks_cleanBeforeEating>
+    <KeitetsuTweaks_cleanBeforeEating_Desc>Before colonists sit down to eat or relax at a gathering spot, they get their food or drink and then clean the room. Very hungry colonists eat first.</KeitetsuTweaks_cleanBeforeEating_Desc>
+    <KeitetsuTweaks_cleanBeforeWorkLimit>Filth cleaned before work or eating: {0}</KeitetsuTweaks_cleanBeforeWorkLimit>
+    <KeitetsuTweaks_cleanBeforeWorkLimit_Desc>The most filth cleaned in one go.</KeitetsuTweaks_cleanBeforeWorkLimit_Desc>
+    <KeitetsuTweaks_cleanWhileCrafting>Clean between fetching and crafting</KeitetsuTweaks_cleanWhileCrafting>
+    <KeitetsuTweaks_cleanWhileCrafting_Desc>Colonists fetch the ingredients for a bill first and clean around the workbench right before they start crafting. For bills, this replaces "Clean before work".</KeitetsuTweaks_cleanWhileCrafting_Desc>
+    <KeitetsuTweaks_cleanWhileCraftingLimit>Filth cleaned before crafting: {0}</KeitetsuTweaks_cleanWhileCraftingLimit>
+    <KeitetsuTweaks_cleanWhileCraftingLimit_Desc>The most filth cleaned in one go.</KeitetsuTweaks_cleanWhileCraftingLimit_Desc>
+    <KeitetsuTweaks_cleanPerBench>Cleaning switch on workbenches</KeitetsuTweaks_cleanPerBench>
+    <KeitetsuTweaks_cleanPerBench_Desc>Every workbench gets a switch to turn off cleaning for its bills, for example at a butcher table.</KeitetsuTweaks_cleanPerBench_Desc>
+    <KeitetsuTweaks_cleanAfterTending>Clean after tending</KeitetsuTweaks_cleanAfterTending>
+    <KeitetsuTweaks_cleanAfterTending_Desc>After tending a patient, the doctor cleans the room, unless somebody else still needs tending or you ordered the tending yourself.</KeitetsuTweaks_cleanAfterTending_Desc>
+    <KeitetsuTweaks_cleanAfterTendingLimit>Filth cleaned after tending: {0}</KeitetsuTweaks_cleanAfterTendingLimit>
+    <KeitetsuTweaks_cleanAfterTendingLimit_Desc>The most filth cleaned in one go.</KeitetsuTweaks_cleanAfterTendingLimit_Desc>
+    <KeitetsuTweaks_skipSnowClearing>Don't clear snow while it falls</KeitetsuTweaks_skipSnowClearing>
+    <KeitetsuTweaks_skipSnowClearing_Desc>Colonists don't clear snow or sand while it snows or rains or during a sandstorm. You can still order it.</KeitetsuTweaks_skipSnowClearing_Desc>
+
+    <!-- Work and hauling -->
+    <KeitetsuTweaks_gatherIngredients>Gather all ingredients first</KeitetsuTweaks_gatherIngredients>
+    <KeitetsuTweaks_gatherIngredients_Desc>For bills with several ingredients, colonists put them all into their inventory in one round instead of walking to the workbench with each one. If the job is interrupted, they put them down.</KeitetsuTweaks_gatherIngredients_Desc>
+    <KeitetsuTweaks_gatherRespectCapacity>Respect carrying capacity</KeitetsuTweaks_gatherRespectCapacity>
+    <KeitetsuTweaks_gatherRespectCapacity_Desc>Only put ingredients into the inventory that the colonist can carry without being slowed down. The rest is fetched as usual.</KeitetsuTweaks_gatherRespectCapacity_Desc>
+    <KeitetsuTweaks_haulIngredientsFirst>Haul ingredients to storage first</KeitetsuTweaks_haulIngredientsFirst>
+    <KeitetsuTweaks_haulIngredientsFirst_Desc>If an ingredient lies around outside the workbench's room and only a part of the stack is needed, colonists first haul the whole stack to storage, if that is closer than the workbench. Only colonists who can haul.</KeitetsuTweaks_haulIngredientsFirst_Desc>
+    <KeitetsuTweaks_sensibleDetours>Sensible detours</KeitetsuTweaks_sensibleDetours>
+    <KeitetsuTweaks_sensibleDetours_Desc>On the way to a job, colonists may haul something that lies along the way. For bills, the game measures the way to the workbench, although they walk to the ingredients first. With this, it measures the way to the first ingredient.</KeitetsuTweaks_sensibleDetours_Desc>
+    <KeitetsuTweaks_spoilingIngredientsFirst>Use spoiling ingredients first</KeitetsuTweaks_spoilingIngredientsFirst>
+    <KeitetsuTweaks_spoilingIngredientsFirst_Desc>For bills, colonists take the ingredients that spoil soonest, and the oldest among frozen ones. This applies to the ingredients the game finds near the workbench and to everything in the same storage; it doesn't search the whole map for older ones.</KeitetsuTweaks_spoilingIngredientsFirst_Desc>
+    <KeitetsuTweaks_fullIngredientList>Full ingredient list</KeitetsuTweaks_fullIngredientList>
+    <KeitetsuTweaks_fullIngredientList_Desc>Where a recipe's description only says "ingredients", it lists everything that can be used.</KeitetsuTweaks_fullIngredientList_Desc>
+    <KeitetsuTweaks_unloadButton>Unload button in the inventory</KeitetsuTweaks_unloadButton>
+    <KeitetsuTweaks_unloadButton_Desc>Items in a colonist's inventory, clothes and weapons get a button in the gear tab. The colonist then brings the item to storage, or drops it if there is no room. Click again to cancel.</KeitetsuTweaks_unloadButton_Desc>
+    <KeitetsuTweaks_putBackInInventory>Put items back into the inventory</KeitetsuTweaks_putBackInInventory>
+    <KeitetsuTweaks_putBackInInventory_Desc>If colonists are interrupted while using something from their inventory, such as a meal or medicine, they put it back instead of dropping it.</KeitetsuTweaks_putBackInInventory_Desc>
+
+    <!-- Food and drugs -->
+    <KeitetsuTweaks_spoilingMealsFirst>Eat spoiling meals first</KeitetsuTweaks_spoilingMealsFirst>
+    <KeitetsuTweaks_spoilingMealsFirst_Desc>The sooner food spoils, the more colonists prefer it. A better kind of meal still counts for more.</KeitetsuTweaks_spoilingMealsFirst_Desc>
+    <KeitetsuTweaks_rightAmountOfSweets>The right amount of sweets</KeitetsuTweaks_rightAmountOfSweets>
+    <KeitetsuTweaks_rightAmountOfSweets_Desc>Colonists who eat for recreation, such as chocolate, only take as much as still fits into their stomach.</KeitetsuTweaks_rightAmountOfSweets_Desc>
+    <KeitetsuTweaks_packFoodSooner>Pack food sooner</KeitetsuTweaks_packFoodSooner>
+    <KeitetsuTweaks_packFoodSooner_Desc>Colonists already pack a meal when they are 30% fed instead of 60%. Has no effect together with "Don't pack food".</KeitetsuTweaks_packFoodSooner_Desc>
+    <KeitetsuTweaks_feedAnimalsHay>Hay for taming and training</KeitetsuTweaks_feedAnimalsHay>
+    <KeitetsuTweaks_feedAnimalsHay_Desc>Colonists also use hay to tame and train animals that eat it, and avoid using food for people.</KeitetsuTweaks_feedAnimalsHay_Desc>
+    <KeitetsuTweaks_treatsForPatients>Treats for patients</KeitetsuTweaks_treatsForPatients>
+    <KeitetsuTweaks_treatsForPatients_Desc>Colonists who visit a patient, for recreation or as a doctor's work, bring food or a drug that is fun, if there is any. Drugs only if the patient's drug policy allows them for recreation.</KeitetsuTweaks_treatsForPatients_Desc>
+    <KeitetsuTweaks_drugsByPotentialMood>Drug policies look ahead</KeitetsuTweaks_drugsByPotentialMood>
+    <KeitetsuTweaks_drugsByPotentialMood_Desc>A drug that is only to be taken below a certain mood is not taken if the colonist's mood is already rising above it.</KeitetsuTweaks_drugsByPotentialMood_Desc>
+    <KeitetsuTweaks_anyDrugFromInventory>Take any drug from the inventory</KeitetsuTweaks_anyDrugFromInventory>
+    <KeitetsuTweaks_anyDrugFromInventory_Desc>The button to take a drug from the inventory also shows for drugs the colonist would refuse, for example teetotalers. Their mood may suffer.</KeitetsuTweaks_anyDrugFromInventory_Desc>
+    <KeitetsuTweaks_randomIngredients>Random ingredients in found meals</KeitetsuTweaks_randomIngredients>
+    <KeitetsuTweaks_randomIngredients_Desc>Meals from traders, visitors, raiders and quests contain ordinary ingredients instead of none. Never human or insect meat or fungus, but it can be meat.</KeitetsuTweaks_randomIngredients_Desc>
+    <KeitetsuTweaks_insectMeatIsNormal>Insect meat stacks</KeitetsuTweaks_insectMeatIsNormal>
+    <KeitetsuTweaks_insectMeatIsNormal_Desc>Meals with insect meat stack with other meals. The ideoligion's opinion of insect meat stays the same.</KeitetsuTweaks_insectMeatIsNormal_Desc>
+
+    <!-- Leisure -->
+    <KeitetsuTweaks_socialRelaxEconomy>Drink up in time</KeitetsuTweaks_socialRelaxEconomy>
+    <KeitetsuTweaks_socialRelaxEconomy_Desc>Colonists who relax with a drink finish it as soon as it fills up the rest of their recreation, instead of sitting there until it is full without the drink.</KeitetsuTweaks_socialRelaxEconomy_Desc>
+    <KeitetsuTweaks_meditationEconomy>Meditate only as long as needed</KeitetsuTweaks_meditationEconomy>
+    <KeitetsuTweaks_meditationEconomy_Desc>Colonists who meditate in their free time stop once they have reached their desired psyfocus and gain no more recreation from it. Doesn't apply to hours scheduled for meditation.</KeitetsuTweaks_meditationEconomy_Desc>
+    <KeitetsuTweaks_outdoorRecreation>Recreation outdoors</KeitetsuTweaks_outdoorRecreation>
+    <KeitetsuTweaks_outdoorRecreation_Desc>Colonists who have been indoors for too long look for recreation outdoors first, if the weather is good.</KeitetsuTweaks_outdoorRecreation_Desc>
+    <KeitetsuTweaks_otherNeedsDuringRecreation>Other things during recreation time</KeitetsuTweaks_otherNeedsDuringRecreation>
+    <KeitetsuTweaks_otherNeedsDuringRecreation_Desc>Once a colonist's recreation is full, they do other things until it has dropped to 80%, instead of going back for more every few minutes. If they wake up early and aren't full yet, they have some fun before going to work. Has no effect together with "Endless recreation".</KeitetsuTweaks_otherNeedsDuringRecreation_Desc>
+    <KeitetsuTweaks_moodRecoversAsleep>Mood recovers while asleep</KeitetsuTweaks_moodRecoversAsleep>
+    <KeitetsuTweaks_moodRecoversAsleep_Desc>The mood of sleeping people normally doesn't change. With this, a mood below 50% rises by 2% per hour of sleep, but not above the level their current thoughts lead to.</KeitetsuTweaks_moodRecoversAsleep_Desc>
+    <KeitetsuTweaks_wanderSheltered>Stay inside in bad weather</KeitetsuTweaks_wanderSheltered>
+    <KeitetsuTweaks_wanderSheltered_Desc>Idle colonists wander around under a roof if it rains, is too hot or too cold or something bad is in the air. Your animals do so during toxic fallout and in a vacuum.</KeitetsuTweaks_wanderSheltered_Desc>
+    <KeitetsuTweaks_wanderPolitely>Stay out of other people's rooms</KeitetsuTweaks_wanderPolitely>
+    <KeitetsuTweaks_wanderPolitely_Desc>Idle colonists, guests and tame animals don't wander into other people's bedrooms, prison cells, hospitals, fridges or containment cells.</KeitetsuTweaks_wanderPolitely_Desc>
 
     <!-- Apparel -->
     <KeitetsuTweaks_renderHairOverClothing>Render hair over clothing</KeitetsuTweaks_renderHairOverClothing>
@@ -253,4 +339,11 @@
     <KeitetsuTweaks_OrbitalTraderAlert_Desc>An orbital trader is in range. Use a comms console to trade before it leaves:</KeitetsuTweaks_OrbitalTraderAlert_Desc>
     <KeitetsuTweaks_TraderPawnAlert>Trader on the map</KeitetsuTweaks_TraderPawnAlert>
     <KeitetsuTweaks_TraderPawnAlert_Desc>A trader you can trade with is on your map:</KeitetsuTweaks_TraderPawnAlert_Desc>
+
+    <!-- Buttons -->
+    <KeitetsuTweaks_Unlimited>unlimited</KeitetsuTweaks_Unlimited>
+    <KeitetsuTweaks_CleanAround>Clean first</KeitetsuTweaks_CleanAround>
+    <KeitetsuTweaks_CleanAround_Desc>Colonists clean around this workbench before they work on its bills.</KeitetsuTweaks_CleanAround_Desc>
+    <KeitetsuTweaks_UnloadItem>Bring to storage</KeitetsuTweaks_UnloadItem>
+    <KeitetsuTweaks_UnloadItemCancel>Don't bring to storage</KeitetsuTweaks_UnloadItemCancel>
 </LanguageData>

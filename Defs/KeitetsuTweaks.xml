@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Defs>
+    <!-- The unload button in the gear tab (Source/Tweaks/Inventory.cs). -->
+    <JobDef>
+        <defName>KeitetsuTweaks_UnloadItem</defName>
+        <driverClass>KeitetsuTweaks.Tweaks.JobDriver_UnloadItem</driverClass>
+        <reportString>unloading TargetA.</reportString>
+        <casualInterruptible>false</casualInterruptible>
+    </JobDef>
+
+    <!-- Refrigerated storerooms (Source/Tweaks/Needs.cs); never chosen while the tweak is off. -->
+    <RoomRoleDef>
+        <defName>KeitetsuTweaks_Fridge</defName>
+        <label>fridge</label>
+        <workerClass>KeitetsuTweaks.Tweaks.RoomRoleWorker_Fridge</workerClass>
+    </RoomRoleDef>
+</Defs>

@@ -74,6 +74,7 @@ namespace KeitetsuTweaks
         public float roomSpaceThresholds = 1f;
         [RequiresRestart] public bool filthVanishes;
         [RequiresRestart] public bool filthVanishesAnomaly;
+        public bool fridgeRooms;
 
         // Colonists
         [RequiresRestart] public bool noDebuffForBanishing;
@@ -94,6 +95,47 @@ namespace KeitetsuTweaks
         public bool properSuppression;
         public float suppressionThreshold = 0.5f;
         public bool youLookFine;
+
+        // Cleaning
+        public bool cleanBeforeWork;
+        public bool cleanBeforeEating;
+        public int cleanBeforeWorkLimit = 10;
+        public bool cleanWhileCrafting;
+        public int cleanWhileCraftingLimit = 10;
+        public bool cleanPerBench;
+        public bool cleanAfterTending;
+        public int cleanAfterTendingLimit = 10;
+        public bool skipSnowClearing;
+
+        // Work and hauling
+        public bool gatherIngredients;
+        public bool gatherRespectCapacity = true;
+        public bool haulIngredientsFirst;
+        public bool sensibleDetours;
+        public bool spoilingIngredientsFirst;
+        public bool fullIngredientList;
+        public bool unloadButton;
+        public bool putBackInInventory;
+
+        // Food and drugs
+        public bool spoilingMealsFirst;
+        public bool rightAmountOfSweets;
+        [RequiresRestart] public bool packFoodSooner;
+        public bool feedAnimalsHay;
+        public bool treatsForPatients;
+        public bool drugsByPotentialMood;
+        public bool anyDrugFromInventory;
+        public bool randomIngredients;
+        [RequiresRestart] public bool insectMeatIsNormal;
+
+        // Needs and leisure
+        public bool socialRelaxEconomy;
+        public bool meditationEconomy;
+        public bool outdoorRecreation;
+        public bool otherNeedsDuringRecreation;
+        public bool moodRecoversAsleep;
+        public bool wanderSheltered;
+        public bool wanderPolitely;
 
         // Apparel
         [RequiresRestart] public bool renderHairOverClothing;

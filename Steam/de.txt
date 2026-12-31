@@ -25,7 +25,7 @@ Neue Regale erlauben anfangs nichts
 [*][b]Geschütztürme immer nachladen[/b]
 Geschütztürme werden nachgeladen, sobald sie etwas Munition verbraucht haben
 [*][b]Größere Reichweite für angeschlossene Bauwerke[/b]
-Werkzeugschränke, Vitalmonitore, Genbanken usw. verbinden sich über eine größere Entfernung und durch Wände (einstellbar)
+Werkzeugschränke, Vitalmonitore, Genbanken usw. reichen weiter und durch Wände (einstellbar)
 [*][b]Sterile Fliesen sind nicht hässlich[/b]
 Attraktivität 0 statt -1
 [*][b]Voller Ertrag beim Abreißen[/b]
@@ -43,11 +43,12 @@ Wracks und Ruinen geben Stahlschrott oder Stahl und Bauteile zurück
 Räume werden früher [i]imposant[/i], [i]reich[/i] oder [i]geräumig[/i] (einstellbar)
 [*][b]Schmutz verschwindet mit Regen und Zeit[/b]
 Regen wäscht jeden Schmutz weg, alter Schmutz verschwindet nach etwa zwei Wochen
+[*][b]Kühlraum als Raumtyp[/b]
 [/list]
 [h3]Forschung[/h3]
 [list]
 [*][b]Technologischer Aufstieg[/b]
-Deine Technologiestufe wächst mit deiner Forschung, mit einstellbaren Forschungskosten, ausgeblendeter Forschung und einem Zähler im Forschungsfenster
+Deine Technologiestufe wächst mit deiner Forschung (Kosten einstellbar, Zähler im Forschungsfenster)
 [/list]
 [h3]Kolonisten[/h3]
 [list]
@@ -57,7 +58,7 @@ Untätige Kolonisten entspannen sich, statt herumzulaufen
 [*][b]Keine zufällige Verwandtschaft[/b]
 Neue Personen bekommen keine zufälligen Verwandten
 [*][b]Rücksichtsvolles Umwerben[/b]
-Keine Umwerbungsversuche von oder bei glücklich vergebenen Kolonisten oder kurz nach einer Abfuhr
+Kein Umwerben, wenn jemand glücklich vergeben ist, oder kurz nach einer Abfuhr
 [*][b]Orientierung zählt in Beziehungen[/b]
 Unpassende Paare trennen sich öfter und heiraten nicht
 [*][b]Gefühlskalte Psychopathen[/b]
@@ -74,6 +75,17 @@ Steinschneiden trainiert Handwerk, geschickte Handwerker schneiden schneller
 [*][b]Haare über der Kleidung zeichnen[/b]
 Lange Haare bleiben von hinten über Staubmantel und Parka sichtbar
 [*][b]Masken mit Hüten tragen[/b]
+[/list]
+[h3]Verhalten[/h3]
+[list]
+[*][b]Putzen[/b]
+Vor Arbeit und Essen, nach dem Behandeln; Schalter an Werkbänken
+[*][b]Arbeit und Tragen[/b]
+Zutaten einsammeln oder erst ins Lager tragen, Verderbliches zuerst, sinnvolle Umwege, volle Zutatenliste, Knopf zum Ausladen
+[*][b]Essen und Drogen[/b]
+Verderbliches zuerst, Naschen in Maßen, Heu zum Zähmen, Leckereien für Patienten, klügere Drogenrichtlinien, Zutaten in fremden Mahlzeiten
+[*][b]Freizeit[/b]
+Entspannung im Freien, Stimmung erholt sich im Schlaf, Untätige meiden Regen und fremde Zimmer
 [/list]
 [h3]Pflanzen und Bäume[/h3]
 [list]
@@ -135,7 +147,7 @@ Mehr Genpakete pro Genbank (einstellbar)
 [h3]Anomaly[/h3]
 [list]
 [*][b]Bewegliche Anomalien[/b]
-Der Monolith der Leere und die verzerrten Obelisken lassen sich demontieren, versetzen und auf einem Gravschiff mitnehmen
+Der Monolith der Leere und die verzerrten Obelisken lassen sich demontieren und versetzen, auch auf ein Gravschiff
 [*][b]Umpflanzbare Heroldbäume[/b]
 [*][b]Regen wäscht graues Fleisch und Wiedergänger-Schmutz weg[/b]
 Zusammen mit [i]Schmutz verschwindet mit Regen und Zeit[/i]
@@ -152,10 +164,7 @@ Zusammen mit [i]Schmutz verschwindet mit Regen und Zeit[/i]
 [*]RimWorld 1.7
 [*]Benötigt [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
 [*]Kann in bestehenden Spielständen hinzugefügt oder entfernt werden
-[*]Viele Tweaks sind von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] von FrozenSnowFox inspiriert. Schalte denselben Tweak nicht in beiden Mods ein.
-[*]Viele Tweaks sind außerdem von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] von Neronix17 inspiriert. Schalte denselben Tweak nicht in beiden Mods ein.
-[*]Endlose Entspannung ist von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] von seobongzu inspiriert. Nutze nicht beide gleichzeitig.
-[*]Die Tweaks zu Liebesleben und Psychopathen sind von [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702]Less Stupid Romance Attempt (Continued)[/url] von Mlie inspiriert, ursprünglich von Dazz Aephiex. Nutze nicht beide gleichzeitig.
+[*]Inspiriert von diesen Mods. Schalte denselben Tweak nicht doppelt ein: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] von FrozenSnowFox, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] von Neronix17, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] von seobongzu, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702]Less Stupid Romance Attempt (Continued)[/url] von Mlie, ursprünglich von Dazz Aephiex, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193]Common Sense[/url] von avilmask.
 [/list]
 
 [h2]Übersetzungen[/h2]

@@ -5,16 +5,20 @@ personal mod. Requires [Harmony](https://steamcommunity.com/sharedfiles/filedeta
 Every tweak is off by default and is switched on or adjusted under
 **Options → Mod settings → Keitetsu's Tweaks**. Options marked with * take
 effect after a restart, the others immediately. The sections are grouped into tabs (Colony,
-People, World, DLCs); DLC sections only show up when the DLC is active.
+People, Behavior, World, DLCs); DLC sections only show up when the DLC is active.
 
 | Section | Tweaks |
 |---|---|
 | Items and food | stackable chunks, insect jelly isn't a meal, less desirable survival meals and pemmican, table search radius, hay doesn't need cooling, pretty precious metals, stronger steel |
 | Buildings | no default storage settings, always refuel turrets, increased facility range, sterile tiles aren't ugly, full deconstruct return, no breakdowns, movable cryptosleep caskets, torches burn forever, deconstructible ancient ruins |
-| Rooms and filth | room stat and space thresholds, filth vanishes with rain and time |
+| Rooms and filth | room stat and space thresholds, filth vanishes with rain and time, fridge as a room type |
 | Research | tech traversal: a tech level that grows with your research |
 | Colonists | no mood penalty for banishing, endless recreation, no random relations, considerate romance, orientation matters in relationships, cold psychopaths, don't pack food, milder insulting sprees, lower prisoner expectations, skilled stonecutting |
 | Apparel | hair over clothing, masks with hats |
+| Cleaning | clean before work, before eating, between fetching and crafting and after tending, cleaning switch on workbenches, don't clear snow while it falls |
+| Work and hauling | gather all ingredients first, haul ingredients to storage first, sensible detours, use spoiling ingredients first, full ingredient list, unload button in the inventory, put items back into the inventory |
+| Food and drugs | eat spoiling meals first, the right amount of sweets, pack food sooner, hay for taming and training, treats for patients, drug policies look ahead, take any drug from the inventory, random ingredients in found meals, insect meat stacks |
+| Leisure | drink up in time, meditate only as long as needed, recreation outdoors, other things during recreation time, mood recovers while asleep, stay inside in bad weather, stay out of other people's rooms |
 | Plants and trees | tidy crop textures |
 | Storyteller and quests | more traders and visitors with Randy, more varied quest rewards, show offered pawns, infestation-blocking floors, orbital trader and trader alerts, colony size, raid strategies |
 | Royalty | gunlinks give mortar accuracy, anima grass never dies, meditation ignores nearby buildings, replantable anima trees, no backstory limits for meditation, higher royal apparel counts for lower titles |
@@ -35,14 +39,18 @@ The settings explain each tweak below its option.
   harvesters) alone.
 - Don't turn on the same tweak here and in FrozenSnowFox Tweaks or Tweaks Galore, and don't
   use endless recreation together with Endless Recreation, or the romance and psychopath tweaks
-  together with Less Stupid Romance Attempt.
+  together with Less Stupid Romance Attempt, or the tweaks under Behavior together with Common
+  Sense.
+- "Use spoiling ingredients first" only sorts the ingredients the game finds near the workbench
+  and what is in the same storage; it doesn't search the whole map for older ones.
 - Tech traversal changes the tech level of the player faction def, which other mods may read
   too. Its research window options only affect the vanilla research window.
 - Torches burn forever leaves braziers alone: the game refuels them in generated throne rooms.
 
 ## How it works
 
-There are three kinds of tweaks:
+There are three kinds of tweaks. `Defs/` only holds the job of the unload button and the fridge
+room role, which do nothing while their tweak is off.
 
 - **XML patches** in `Patches/` change defs while the game loads. Each is wrapped in
   `KeitetsuTweaks.PatchOperationTweak` (`Source/PatchOperationTweak.cs`), which applies its
@@ -55,6 +63,9 @@ There are three kinds of tweaks:
 - **Harmony patches** (`Source/Tweaks/EndlessRecreation.cs`, `SmallPatches.cs`,
   `TechTraversal.cs` ...) change game code. All patches are applied at startup by
   `Harmony.PatchAll` and check their setting on every call, so they take effect immediately.
+  The tweaks for bills (`Bills.cs`) and for cleaning before eating (`Cleaning.cs`) add toils to
+  the vanilla jobs. These are always there and skip themselves while their setting is off, so a
+  saved job continues at the right toil.
   The alerts in `TraderAlerts.cs` are found by the game itself and only show while their
   setting is on.
 
@@ -83,7 +94,7 @@ project builds without RimWorld installed. The DLL goes to `Assemblies/`.
 dotnet build -c Release
 MODS=~/.local/share/Steam/steamapps/common/RimWorld/Mods
 mkdir -p "$MODS/KeitetsuTweaks"
-cp -r About Assemblies Languages Patches LICENSE "$MODS/KeitetsuTweaks/"
+cp -r About Assemblies Defs Languages Patches LICENSE "$MODS/KeitetsuTweaks/"
 ```
 
 ### Windows (PowerShell)
@@ -92,7 +103,7 @@ cp -r About Assemblies Languages Patches LICENSE "$MODS/KeitetsuTweaks/"
 dotnet build -c Release
 $mods = "C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods"
 New-Item -ItemType Directory -Force "$mods\KeitetsuTweaks" | Out-Null
-Copy-Item -Recurse -Force About, Assemblies, Languages, Patches, LICENSE "$mods\KeitetsuTweaks\"
+Copy-Item -Recurse -Force About, Assemblies, Defs, Languages, Patches, LICENSE "$mods\KeitetsuTweaks\"
 ```
 
 Adjust the Mods path if RimWorld is installed elsewhere.
@@ -112,5 +123,7 @@ by Neronix17, endless recreation by
 [Endless Recreation](https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716) by
 seobongzu, the romance and psychopath tweaks by
 [Less Stupid Romance Attempt (Continued)](https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702)
-by Mlie, originally by Dazz Aephiex; the patches here are written from scratch.
+by Mlie, originally by Dazz Aephiex, the tweaks under Behavior and the fridge room type by
+[Common Sense](https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193) by avilmask;
+the patches here are written from scratch.
 Licensed under the MIT License, see [LICENSE](LICENSE).

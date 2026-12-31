@@ -43,6 +43,7 @@ Wrecks and ruins return slag, or steel and components
 Rooms reach [i]impressive[/i], [i]rich[/i] or [i]spacious[/i] sooner (adjustable)
 [*][b]Filth vanishes with rain and time[/b]
 Rain washes away all filth, old filth vanishes after about two weeks
+[*][b]Fridge as a room type[/b]
 [/list]
 [h3]Research[/h3]
 [list]
@@ -74,6 +75,17 @@ Cutting stone trains crafting, skilled crafters cut faster
 [*][b]Render hair over clothing[/b]
 Long hair stays visible over dusters and parkas from behind
 [*][b]Wear masks with hats[/b]
+[/list]
+[h3]Behavior[/h3]
+[list]
+[*][b]Cleaning[/b]
+Before work and eating, between fetching and crafting, after tending; switch on workbenches; no clearing of falling snow
+[*][b]Work and hauling[/b]
+Gather all ingredients first, haul them to storage first, use spoiling ones first, sensible detours, full ingredient list, unload button, interrupted items back into the inventory
+[*][b]Food and drugs[/b]
+Spoiling meals first, sweets in moderation, pack food sooner, hay for taming, treats for patients, smarter drug policies, any drug from the inventory, ingredients in found meals, insect meat stacks
+[*][b]Leisure[/b]
+Shorter drinking and meditating, recreation outdoors, mood recovers while asleep, idle colonists avoid bad weather and other people's rooms
 [/list]
 [h3]Plants and trees[/h3]
 [list]
@@ -152,10 +164,7 @@ Together with [i]Filth vanishes with rain and time[/i]
 [*]RimWorld 1.7
 [*]Requires [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077]Harmony[/url]
 [*]Can be added to or removed from an existing save
-[*]Many tweaks are inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] by FrozenSnowFox. Don't turn on the same tweak in both mods.
-[*]Many tweaks are also inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] by Neronix17. Don't turn on the same tweak in both mods.
-[*]Endless recreation is inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] by seobongzu. Don't use both at the same time.
-[*]The romance and psychopath tweaks are inspired by [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702]Less Stupid Romance Attempt (Continued)[/url] by Mlie, originally by Dazz Aephiex. Don't use both at the same time.
+[*]Inspired by these mods. Don't turn on the same tweak in two mods at once: [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2893432492]FrozenSnowFox Tweaks[/url] by FrozenSnowFox, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2695164414]Tweaks Galore[/url] by Neronix17, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3410477716]Endless Recreation[/url] by seobongzu, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2014603702]Less Stupid Romance Attempt (Continued)[/url] by Mlie, originally by Dazz Aephiex, [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1561769193]Common Sense[/url] by avilmask.
 [/list]
 
 [h2]Translations[/h2]

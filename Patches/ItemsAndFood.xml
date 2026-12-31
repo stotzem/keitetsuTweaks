@@ -99,4 +99,15 @@
         </operations>
     </Operation>
 
+    <!-- Insect meat is normal: meals with insect meat stack with other meals. The tag only
+         exists with Ideology. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>insectMeatIsNormal</setting>
+        <operations>
+            <li Class="PatchOperationRemove">
+                <xpath>/Defs/ThingDef/ingredient/mergeCompatibilityTags/li[text()="InsectMeat"]</xpath>
+            </li>
+        </operations>
+    </Operation>
+
 </Patch>

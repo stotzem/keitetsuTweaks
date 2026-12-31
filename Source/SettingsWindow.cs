@@ -115,6 +115,11 @@ namespace KeitetsuTweaks
                 new Group("People")
                     .Add(new Section("Colonists", Colonists))
                     .Add(new Section("Apparel", Apparel)),
+                new Group("Behavior")
+                    .Add(new Section("Cleaning", Cleaning))
+                    .Add(new Section("WorkAndHauling", WorkAndHauling))
+                    .Add(new Section("FoodAndDrugs", FoodAndDrugs))
+                    .Add(new Section("Leisure", Leisure)),
                 new Group("World")
                     .Add(new Section("PlantsAndTrees", PlantsAndTrees))
                     .Add(new Section("StorytellerAndQuests", StorytellerAndQuests)),
@@ -198,6 +203,7 @@ namespace KeitetsuTweaks
             PercentSlider(l, nameof(s.roomStatThresholds), ref s.roomStatThresholds, 0.25f, 1f);
             PercentSlider(l, nameof(s.roomSpaceThresholds), ref s.roomSpaceThresholds, 0.25f, 1f);
             Check(l, nameof(s.filthVanishes), ref s.filthVanishes);
+            Check(l, nameof(s.fridgeRooms), ref s.fridgeRooms);
         }
 
         private static void Colonists(Listing_Standard l, KeitetsuTweaksSettings s)
@@ -212,6 +218,77 @@ namespace KeitetsuTweaks
             Check(l, nameof(s.insultingSpreeNerf), ref s.insultingSpreeNerf);
             Check(l, nameof(s.lowerPrisonerExpectations), ref s.lowerPrisonerExpectations);
             Check(l, nameof(s.skilledStonecutting), ref s.skilledStonecutting);
+        }
+
+        private static void Cleaning(Listing_Standard l, KeitetsuTweaksSettings s)
+        {
+            Check(l, nameof(s.cleanBeforeWork), ref s.cleanBeforeWork);
+            Check(l, nameof(s.cleanBeforeEating), ref s.cleanBeforeEating);
+            if (s.cleanBeforeWork || s.cleanBeforeEating)
+            {
+                LimitSlider(l, nameof(s.cleanBeforeWorkLimit), ref s.cleanBeforeWorkLimit);
+            }
+            Check(l, nameof(s.cleanWhileCrafting), ref s.cleanWhileCrafting);
+            if (s.cleanWhileCrafting)
+            {
+                LimitSlider(l, nameof(s.cleanWhileCraftingLimit), ref s.cleanWhileCraftingLimit);
+            }
+            if (s.cleanBeforeWork || s.cleanWhileCrafting)
+            {
+                Check(l, nameof(s.cleanPerBench), ref s.cleanPerBench);
+            }
+            Check(l, nameof(s.cleanAfterTending), ref s.cleanAfterTending);
+            if (s.cleanAfterTending)
+            {
+                LimitSlider(l, nameof(s.cleanAfterTendingLimit), ref s.cleanAfterTendingLimit);
+            }
+            Check(l, nameof(s.skipSnowClearing), ref s.skipSnowClearing);
+        }
+
+        private static void WorkAndHauling(Listing_Standard l, KeitetsuTweaksSettings s)
+        {
+            Check(l, nameof(s.gatherIngredients), ref s.gatherIngredients);
+            if (s.gatherIngredients)
+            {
+                SubCheck(l, nameof(s.gatherRespectCapacity), ref s.gatherRespectCapacity);
+            }
+            Check(l, nameof(s.haulIngredientsFirst), ref s.haulIngredientsFirst);
+            Check(l, nameof(s.sensibleDetours), ref s.sensibleDetours);
+            Check(l, nameof(s.spoilingIngredientsFirst), ref s.spoilingIngredientsFirst);
+            Check(l, nameof(s.fullIngredientList), ref s.fullIngredientList);
+            Check(l, nameof(s.unloadButton), ref s.unloadButton);
+            Check(l, nameof(s.putBackInInventory), ref s.putBackInInventory);
+        }
+
+        private static void FoodAndDrugs(Listing_Standard l, KeitetsuTweaksSettings s)
+        {
+            Check(l, nameof(s.spoilingMealsFirst), ref s.spoilingMealsFirst);
+            Check(l, nameof(s.rightAmountOfSweets), ref s.rightAmountOfSweets);
+            // Has no effect if colonists don't pack food at all (see Patches/Colonists.xml).
+            if (!s.dontPackFood)
+            {
+                Check(l, nameof(s.packFoodSooner), ref s.packFoodSooner);
+            }
+            Check(l, nameof(s.feedAnimalsHay), ref s.feedAnimalsHay);
+            Check(l, nameof(s.treatsForPatients), ref s.treatsForPatients);
+            Check(l, nameof(s.drugsByPotentialMood), ref s.drugsByPotentialMood);
+            Check(l, nameof(s.anyDrugFromInventory), ref s.anyDrugFromInventory);
+            Check(l, nameof(s.randomIngredients), ref s.randomIngredients);
+            if (ModsConfig.IdeologyActive)
+            {
+                Check(l, nameof(s.insectMeatIsNormal), ref s.insectMeatIsNormal);
+            }
+        }
+
+        private static void Leisure(Listing_Standard l, KeitetsuTweaksSettings s)
+        {
+            Check(l, nameof(s.socialRelaxEconomy), ref s.socialRelaxEconomy);
+            Check(l, nameof(s.meditationEconomy), ref s.meditationEconomy);
+            Check(l, nameof(s.outdoorRecreation), ref s.outdoorRecreation);
+            Check(l, nameof(s.otherNeedsDuringRecreation), ref s.otherNeedsDuringRecreation);
+            Check(l, nameof(s.moodRecoversAsleep), ref s.moodRecoversAsleep);
+            Check(l, nameof(s.wanderSheltered), ref s.wanderSheltered);
+            Check(l, nameof(s.wanderPolitely), ref s.wanderPolitely);
         }
 
         private static void Apparel(Listing_Standard l, KeitetsuTweaksSettings s)
@@ -475,6 +552,20 @@ namespace KeitetsuTweaks
             {
                 string label = ("KeitetsuTweaks_" + field).Translate(result);
                 result = Mathf.RoundToInt(l.SliderLabeled(label, result, min, max));
+                Description(l, field);
+            });
+            value = result;
+        }
+
+        /// <summary>A slider for the most filth cleaned in one go; 0 means unlimited.</summary>
+        private static void LimitSlider(Listing_Standard l, string field, ref int value)
+        {
+            int result = value;
+            Indented(l, () =>
+            {
+                string label = ("KeitetsuTweaks_" + field).Translate(
+                    result == 0 ? "KeitetsuTweaks_Unlimited".Translate().ToString() : result.ToString());
+                result = Mathf.RoundToInt(l.SliderLabeled(label, result, 0, 30));
                 Description(l, field);
             });
             value = result;

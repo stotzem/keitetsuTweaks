@@ -9,6 +9,8 @@
     <KeitetsuTweaks_Group_Colony_Desc>Tweaks für deine Basis: Gegenstände, Nahrung, Gebäude, Räume und Forschung.</KeitetsuTweaks_Group_Colony_Desc>
     <KeitetsuTweaks_Group_People>Bewohner</KeitetsuTweaks_Group_People>
     <KeitetsuTweaks_Group_People_Desc>Tweaks für deine Kolonisten und Gefangenen: Stimmung, Bedürfnisse, Arbeit und Kleidung.</KeitetsuTweaks_Group_People_Desc>
+    <KeitetsuTweaks_Group_Behavior>Verhalten</KeitetsuTweaks_Group_Behavior>
+    <KeitetsuTweaks_Group_Behavior_Desc>Tweaks dafür, was deine Kolonisten von sich aus tun: Putzen, Arbeiten, Essen und Entspannen.</KeitetsuTweaks_Group_Behavior_Desc>
     <KeitetsuTweaks_Group_World>Welt</KeitetsuTweaks_Group_World>
     <KeitetsuTweaks_Group_World_Desc>Tweaks für Pflanzen, den Erzähler, Überfälle, Händler und Quests.</KeitetsuTweaks_Group_World_Desc>
     <KeitetsuTweaks_Group_DLCs>DLCs</KeitetsuTweaks_Group_DLCs>
@@ -26,6 +28,14 @@
     <KeitetsuTweaks_Section_Colonists_Desc>Stimmungsmali, Bedürfnisse, Verwandtschaft, Liebesleben, Zusammenbrüche, Gefangene und Steinbearbeitung.</KeitetsuTweaks_Section_Colonists_Desc>
     <KeitetsuTweaks_Section_Apparel>Kleidung</KeitetsuTweaks_Section_Apparel>
     <KeitetsuTweaks_Section_Apparel_Desc>Welche Haare und Kopfbedeckungen zu sehen sind und was sich zusammen tragen lässt.</KeitetsuTweaks_Section_Apparel_Desc>
+    <KeitetsuTweaks_Section_Cleaning>Putzen</KeitetsuTweaks_Section_Cleaning>
+    <KeitetsuTweaks_Section_Cleaning_Desc>Wann Kolonisten nebenbei putzen und wann sie keinen Schnee räumen.</KeitetsuTweaks_Section_Cleaning_Desc>
+    <KeitetsuTweaks_Section_WorkAndHauling>Arbeit und Tragen</KeitetsuTweaks_Section_WorkAndHauling>
+    <KeitetsuTweaks_Section_WorkAndHauling_Desc>Wie Kolonisten Zutaten für Aufträge holen, und Knöpfe und Regeln fürs Inventar.</KeitetsuTweaks_Section_WorkAndHauling_Desc>
+    <KeitetsuTweaks_Section_FoodAndDrugs>Essen und Drogen</KeitetsuTweaks_Section_FoodAndDrugs>
+    <KeitetsuTweaks_Section_FoodAndDrugs_Desc>Was Menschen und Tiere essen, welche Drogen Kolonisten nehmen und was in fremden Mahlzeiten steckt.</KeitetsuTweaks_Section_FoodAndDrugs_Desc>
+    <KeitetsuTweaks_Section_Leisure>Freizeit</KeitetsuTweaks_Section_Leisure>
+    <KeitetsuTweaks_Section_Leisure_Desc>Entspannung, Meditation, Schlaf und wo untätige Kolonisten umherschlendern.</KeitetsuTweaks_Section_Leisure_Desc>
     <KeitetsuTweaks_Section_PlantsAndTrees>Pflanzen und Bäume</KeitetsuTweaks_Section_PlantsAndTrees>
     <KeitetsuTweaks_Section_PlantsAndTrees_Desc>Wie Felder aussehen.</KeitetsuTweaks_Section_PlantsAndTrees_Desc>
     <KeitetsuTweaks_Section_StorytellerAndQuests>Erzähler und Quests</KeitetsuTweaks_Section_StorytellerAndQuests>
@@ -134,6 +144,8 @@
     <KeitetsuTweaks_filthVanishes_Desc>Regen wäscht jeden Schmutz weg, und Schmutz, der 15 Tage oder länger bliebe, verschwindet nach 14 bis 15 Tagen.</KeitetsuTweaks_filthVanishes_Desc>
     <KeitetsuTweaks_filthVanishesAnomaly>Schmutz verschwindet: auch graues Fleisch und Wiedergänger-Schmutz</KeitetsuTweaks_filthVanishesAnomaly>
     <KeitetsuTweaks_filthVanishesAnomaly_Desc>Regen wäscht auch graues Fleisch und den Schmutz von Wiedergängern weg. Wird nur angezeigt und angewendet, solange „Schmutz verschwindet mit Regen und Zeit“ an ist.</KeitetsuTweaks_filthVanishesAnomaly_Desc>
+    <KeitetsuTweaks_fridgeRooms>Kühlraum als Raumtyp</KeitetsuTweaks_fridgeRooms>
+    <KeitetsuTweaks_fridgeRooms_Desc>Ein Lagerraum mit einer Kühlung, die auf unter 10 °C eingestellt ist, heißt „Kühlraum“ statt „Lagerraum“. Gilt, sobald sich am Raum das nächste Mal etwas ändert.</KeitetsuTweaks_fridgeRooms_Desc>
 
     <!-- Colonists -->
     <KeitetsuTweaks_noDebuffForBanishing>Kein Stimmungsmalus fürs Verbannen</KeitetsuTweaks_noDebuffForBanishing>
@@ -172,6 +184,80 @@
     <KeitetsuTweaks_properSuppression_Desc>Sklaven, deren Unterdrückung die Schwelle unten erreicht, beginnen keinen Sklavenaufstand und schließen sich keinem an.</KeitetsuTweaks_properSuppression_Desc>
     <KeitetsuTweaks_suppressionThreshold>Unterdrückungsschwelle: {0}</KeitetsuTweaks_suppressionThreshold>
     <KeitetsuTweaks_suppressionThreshold_Desc>Ab dieser Unterdrückung gilt ein Sklave als unterdrückt.</KeitetsuTweaks_suppressionThreshold_Desc>
+
+    <!-- Putzen -->
+    <KeitetsuTweaks_cleanBeforeWork>Vor der Arbeit putzen</KeitetsuTweaks_cleanBeforeWork>
+    <KeitetsuTweaks_cleanBeforeWork_Desc>Bevor Kolonisten einen Auftrag beginnen (auch Operationen), forschen, scannen oder sonst in einem Raum an einem Gebäude arbeiten, mit Gefangenen reden, einer Zeremonie zusehen oder sich an einem Gebäude entspannen, putzen sie den Raum. Auch eine Zelle putzen sie, nachdem sie Essen gebracht haben. Nur Schmutz im Heimatgebiet, nur wer im Arbeits-Tab zum Putzen eingeteilt ist, und nicht vor Bauarbeiten oder Befehlen, die du selbst gegeben hast.</KeitetsuTweaks_cleanBeforeWork_Desc>
+    <KeitetsuTweaks_cleanBeforeEating>Vor dem Essen und Beisammensein putzen</KeitetsuTweaks_cleanBeforeEating>
+    <KeitetsuTweaks_cleanBeforeEating_Desc>Bevor Kolonisten sich zum Essen hinsetzen oder an einem Treffpunkt entspannen, holen sie ihr Essen oder Getränk und putzen dann den Raum. Wer sehr hungrig ist, isst zuerst.</KeitetsuTweaks_cleanBeforeEating_Desc>
+    <KeitetsuTweaks_cleanBeforeWorkLimit>Schmutz vor Arbeit oder Essen: {0}</KeitetsuTweaks_cleanBeforeWorkLimit>
+    <KeitetsuTweaks_cleanBeforeWorkLimit_Desc>So viel Schmutz wird höchstens auf einmal geputzt.</KeitetsuTweaks_cleanBeforeWorkLimit_Desc>
+    <KeitetsuTweaks_cleanWhileCrafting>Zwischen Holen und Herstellen putzen</KeitetsuTweaks_cleanWhileCrafting>
+    <KeitetsuTweaks_cleanWhileCrafting_Desc>Kolonisten holen erst die Zutaten für einen Auftrag und putzen dann rund um die Werkbank, direkt bevor sie mit dem Herstellen beginnen. Bei Aufträgen ersetzt das „Vor der Arbeit putzen“.</KeitetsuTweaks_cleanWhileCrafting_Desc>
+    <KeitetsuTweaks_cleanWhileCraftingLimit>Schmutz vor dem Herstellen: {0}</KeitetsuTweaks_cleanWhileCraftingLimit>
+    <KeitetsuTweaks_cleanWhileCraftingLimit_Desc>So viel Schmutz wird höchstens auf einmal geputzt.</KeitetsuTweaks_cleanWhileCraftingLimit_Desc>
+    <KeitetsuTweaks_cleanPerBench>Putz-Schalter an Werkbänken</KeitetsuTweaks_cleanPerBench>
+    <KeitetsuTweaks_cleanPerBench_Desc>Jede Werkbank bekommt einen Schalter, mit dem du das Putzen für ihre Aufträge abschaltest, zum Beispiel am Schlachttisch.</KeitetsuTweaks_cleanPerBench_Desc>
+    <KeitetsuTweaks_cleanAfterTending>Nach dem Behandeln putzen</KeitetsuTweaks_cleanAfterTending>
+    <KeitetsuTweaks_cleanAfterTending_Desc>Nach dem Behandeln putzt der Arzt den Raum, außer jemand anderes muss noch behandelt werden oder du hast die Behandlung selbst befohlen.</KeitetsuTweaks_cleanAfterTending_Desc>
+    <KeitetsuTweaks_cleanAfterTendingLimit>Schmutz nach dem Behandeln: {0}</KeitetsuTweaks_cleanAfterTendingLimit>
+    <KeitetsuTweaks_cleanAfterTendingLimit_Desc>So viel Schmutz wird höchstens auf einmal geputzt.</KeitetsuTweaks_cleanAfterTendingLimit_Desc>
+    <KeitetsuTweaks_skipSnowClearing>Kein Räumen bei Schneefall</KeitetsuTweaks_skipSnowClearing>
+    <KeitetsuTweaks_skipSnowClearing_Desc>Kolonisten räumen keinen Schnee oder Sand, solange es schneit oder regnet oder ein Sandsturm tobt. Du kannst es weiterhin befehlen.</KeitetsuTweaks_skipSnowClearing_Desc>
+
+    <!-- Arbeit und Tragen -->
+    <KeitetsuTweaks_gatherIngredients>Erst alle Zutaten einsammeln</KeitetsuTweaks_gatherIngredients>
+    <KeitetsuTweaks_gatherIngredients_Desc>Bei Aufträgen mit mehreren Zutaten stecken Kolonisten in einer Runde alle ins Inventar, statt mit jeder einzeln zur Werkbank zu laufen. Wird die Arbeit unterbrochen, legen sie die Zutaten ab.</KeitetsuTweaks_gatherIngredients_Desc>
+    <KeitetsuTweaks_gatherRespectCapacity>Tragkraft beachten</KeitetsuTweaks_gatherRespectCapacity>
+    <KeitetsuTweaks_gatherRespectCapacity_Desc>Nur so viele Zutaten ins Inventar stecken, wie der Kolonist tragen kann, ohne langsamer zu werden. Der Rest wird wie gewohnt geholt.</KeitetsuTweaks_gatherRespectCapacity_Desc>
+    <KeitetsuTweaks_haulIngredientsFirst>Zutaten zuerst ins Lager</KeitetsuTweaks_haulIngredientsFirst>
+    <KeitetsuTweaks_haulIngredientsFirst_Desc>Liegt eine Zutat außerhalb des Raums der Werkbank herum und wird nur ein Teil des Stapels gebraucht, tragen Kolonisten erst den ganzen Stapel ins Lager, wenn es näher ist als die Werkbank. Nur wer tragen kann.</KeitetsuTweaks_haulIngredientsFirst_Desc>
+    <KeitetsuTweaks_sensibleDetours>Sinnvolle Umwege</KeitetsuTweaks_sensibleDetours>
+    <KeitetsuTweaks_sensibleDetours_Desc>Auf dem Weg zur Arbeit tragen Kolonisten manchmal etwas weg, das am Weg liegt. Bei Aufträgen misst das Spiel dafür den Weg zur Werkbank, obwohl sie erst zu den Zutaten laufen. Hiermit misst es den Weg zur ersten Zutat.</KeitetsuTweaks_sensibleDetours_Desc>
+    <KeitetsuTweaks_spoilingIngredientsFirst>Verderbliche Zutaten zuerst</KeitetsuTweaks_spoilingIngredientsFirst>
+    <KeitetsuTweaks_spoilingIngredientsFirst_Desc>Bei Aufträgen nehmen Kolonisten die Zutaten, die am ehesten verderben, und unter gefrorenen die ältesten. Das gilt für die Zutaten, die das Spiel in der Nähe der Werkbank findet, und für alles im selben Lager. Es sucht nicht die ganze Karte nach älteren ab.</KeitetsuTweaks_spoilingIngredientsFirst_Desc>
+    <KeitetsuTweaks_fullIngredientList>Vollständige Zutatenliste</KeitetsuTweaks_fullIngredientList>
+    <KeitetsuTweaks_fullIngredientList_Desc>Wo in der Beschreibung eines Rezepts nur allgemein von Zutaten die Rede ist, steht jetzt alles, was sich verwenden lässt.</KeitetsuTweaks_fullIngredientList_Desc>
+    <KeitetsuTweaks_unloadButton>Knopf zum Ausladen im Inventar</KeitetsuTweaks_unloadButton>
+    <KeitetsuTweaks_unloadButton_Desc>Gegenstände im Inventar, Kleidung und Waffen eines Kolonisten bekommen im Ausrüstungs-Tab einen Knopf. Der Kolonist bringt den Gegenstand dann ins Lager oder legt ihn ab, wenn kein Platz ist. Ein zweiter Klick bricht ab.</KeitetsuTweaks_unloadButton_Desc>
+    <KeitetsuTweaks_putBackInInventory>Gegenstände zurück ins Inventar</KeitetsuTweaks_putBackInInventory>
+    <KeitetsuTweaks_putBackInInventory_Desc>Werden Kolonisten unterbrochen, während sie etwas aus ihrem Inventar benutzen, etwa eine Mahlzeit oder Medizin, stecken sie es zurück, statt es fallen zu lassen.</KeitetsuTweaks_putBackInInventory_Desc>
+
+    <!-- Essen und Drogen -->
+    <KeitetsuTweaks_spoilingMealsFirst>Verderbliches Essen zuerst</KeitetsuTweaks_spoilingMealsFirst>
+    <KeitetsuTweaks_spoilingMealsFirst_Desc>Je eher Essen verdirbt, desto lieber nehmen Kolonisten es. Eine bessere Mahlzeit zählt weiterhin mehr.</KeitetsuTweaks_spoilingMealsFirst_Desc>
+    <KeitetsuTweaks_rightAmountOfSweets>Naschen in Maßen</KeitetsuTweaks_rightAmountOfSweets>
+    <KeitetsuTweaks_rightAmountOfSweets_Desc>Wer zur Entspannung isst, zum Beispiel Schokolade, nimmt nur so viel, wie noch in den Magen passt.</KeitetsuTweaks_rightAmountOfSweets_Desc>
+    <KeitetsuTweaks_packFoodSooner>Früher Essen einpacken</KeitetsuTweaks_packFoodSooner>
+    <KeitetsuTweaks_packFoodSooner_Desc>Kolonisten packen schon ab 30 % Sättigung eine Mahlzeit ein statt erst ab 60 %. Wirkt nicht zusammen mit „Kein Essen einpacken“.</KeitetsuTweaks_packFoodSooner_Desc>
+    <KeitetsuTweaks_feedAnimalsHay>Heu zum Zähmen und Trainieren</KeitetsuTweaks_feedAnimalsHay>
+    <KeitetsuTweaks_feedAnimalsHay_Desc>Kolonisten nehmen zum Zähmen und Trainieren auch Heu, wenn das Tier es frisst, und verfüttern möglichst kein Essen für Menschen.</KeitetsuTweaks_feedAnimalsHay_Desc>
+    <KeitetsuTweaks_treatsForPatients>Leckereien für Patienten</KeitetsuTweaks_treatsForPatients>
+    <KeitetsuTweaks_treatsForPatients_Desc>Wer einen Patienten besucht, zur Entspannung oder als Arbeit eines Arztes, bringt etwas zum Naschen oder eine Droge mit, falls vorhanden. Drogen nur, wenn die Drogenrichtlinie des Patienten sie zur Entspannung erlaubt.</KeitetsuTweaks_treatsForPatients_Desc>
+    <KeitetsuTweaks_drugsByPotentialMood>Drogenrichtlinien schauen voraus</KeitetsuTweaks_drugsByPotentialMood>
+    <KeitetsuTweaks_drugsByPotentialMood_Desc>Eine Droge, die nur unterhalb einer bestimmten Stimmung genommen werden soll, wird nicht genommen, wenn die Stimmung ohnehin gerade darüber steigt.</KeitetsuTweaks_drugsByPotentialMood_Desc>
+    <KeitetsuTweaks_anyDrugFromInventory>Jede Droge aus dem Inventar nehmen</KeitetsuTweaks_anyDrugFromInventory>
+    <KeitetsuTweaks_anyDrugFromInventory_Desc>Der Knopf zum Einnehmen im Inventar erscheint auch bei Drogen, die der Kolonist ablehnen würde, etwa bei Abstinenzlern. Das kann auf die Stimmung schlagen.</KeitetsuTweaks_anyDrugFromInventory_Desc>
+    <KeitetsuTweaks_randomIngredients>Zufällige Zutaten in fremden Mahlzeiten</KeitetsuTweaks_randomIngredients>
+    <KeitetsuTweaks_randomIngredients_Desc>Mahlzeiten von Händlern, Besuchern, Angreifern und aus Quests enthalten gewöhnliche Zutaten statt gar keiner. Nie Menschen- oder Insektenfleisch oder Pilze, aber es kann Fleisch sein.</KeitetsuTweaks_randomIngredients_Desc>
+    <KeitetsuTweaks_insectMeatIsNormal>Insektenfleisch stapelt</KeitetsuTweaks_insectMeatIsNormal>
+    <KeitetsuTweaks_insectMeatIsNormal_Desc>Mahlzeiten mit Insektenfleisch lassen sich mit anderen Mahlzeiten stapeln. Was die Ideologie von Insektenfleisch hält, ändert sich nicht.</KeitetsuTweaks_insectMeatIsNormal_Desc>
+
+    <!-- Freizeit -->
+    <KeitetsuTweaks_socialRelaxEconomy>Rechtzeitig austrinken</KeitetsuTweaks_socialRelaxEconomy>
+    <KeitetsuTweaks_socialRelaxEconomy_Desc>Wer sich mit einem Getränk entspannt, trinkt es aus, sobald es für den Rest der Entspannung reicht, statt sitzen zu bleiben, bis sie auch ohne das Getränk voll ist.</KeitetsuTweaks_socialRelaxEconomy_Desc>
+    <KeitetsuTweaks_meditationEconomy>Nur so lange wie nötig meditieren</KeitetsuTweaks_meditationEconomy>
+    <KeitetsuTweaks_meditationEconomy_Desc>Wer in der Freizeit meditiert, hört auf, sobald der gewünschte Psyfokus erreicht ist und es keine Entspannung mehr bringt. Gilt nicht für Stunden, die im Zeitplan für Meditation vorgesehen sind.</KeitetsuTweaks_meditationEconomy_Desc>
+    <KeitetsuTweaks_outdoorRecreation>Entspannung im Freien</KeitetsuTweaks_outdoorRecreation>
+    <KeitetsuTweaks_outdoorRecreation_Desc>Wer zu lange drinnen war, sucht zuerst Entspannung im Freien, wenn das Wetter passt.</KeitetsuTweaks_outdoorRecreation_Desc>
+    <KeitetsuTweaks_otherNeedsDuringRecreation>Anderes in der Entspannungszeit</KeitetsuTweaks_otherNeedsDuringRecreation>
+    <KeitetsuTweaks_otherNeedsDuringRecreation_Desc>Ist die Entspannung voll, macht der Kolonist etwas anderes, bis sie auf 80 % gesunken ist, statt sich alle paar Minuten wieder zu entspannen. Wacht er zu früh auf und ist sie noch nicht voll, entspannt er sich vor der Arbeit. Wirkt nicht zusammen mit „Endlose Entspannung“.</KeitetsuTweaks_otherNeedsDuringRecreation_Desc>
+    <KeitetsuTweaks_moodRecoversAsleep>Stimmung erholt sich im Schlaf</KeitetsuTweaks_moodRecoversAsleep>
+    <KeitetsuTweaks_moodRecoversAsleep_Desc>Normalerweise ändert sich die Stimmung im Schlaf nicht. Hiermit steigt eine Stimmung unter 50 % pro Stunde Schlaf um 2 %, aber nicht höher, als die aktuellen Gedanken es zulassen.</KeitetsuTweaks_moodRecoversAsleep_Desc>
+    <KeitetsuTweaks_wanderSheltered>Bei schlechtem Wetter drinnen bleiben</KeitetsuTweaks_wanderSheltered>
+    <KeitetsuTweaks_wanderSheltered_Desc>Untätige Kolonisten bleiben unter einem Dach, wenn es regnet, zu heiß oder zu kalt ist oder etwas Schädliches in der Luft liegt. Deine Tiere tun das bei giftigem Fallout und im Vakuum.</KeitetsuTweaks_wanderSheltered_Desc>
+    <KeitetsuTweaks_wanderPolitely>Fremde Zimmer meiden</KeitetsuTweaks_wanderPolitely>
+    <KeitetsuTweaks_wanderPolitely_Desc>Untätige Kolonisten, Gäste und zahme Tiere schlendern nicht in fremde Schlafzimmer, Gefängniszellen, Krankenstationen, Kühlräume oder Eindämmungszellen.</KeitetsuTweaks_wanderPolitely_Desc>
 
     <!-- Apparel -->
     <KeitetsuTweaks_renderHairOverClothing>Haare über der Kleidung zeichnen</KeitetsuTweaks_renderHairOverClothing>
@@ -253,4 +339,11 @@
     <KeitetsuTweaks_OrbitalTraderAlert_Desc>Ein Orbitalhändler ist in Reichweite. Handle über eine Funkanlage, bevor er weiterzieht:</KeitetsuTweaks_OrbitalTraderAlert_Desc>
     <KeitetsuTweaks_TraderPawnAlert>Händler auf der Karte</KeitetsuTweaks_TraderPawnAlert>
     <KeitetsuTweaks_TraderPawnAlert_Desc>Ein Händler, mit dem du handeln kannst, ist auf deiner Karte:</KeitetsuTweaks_TraderPawnAlert_Desc>
+
+    <!-- Knöpfe -->
+    <KeitetsuTweaks_Unlimited>unbegrenzt</KeitetsuTweaks_Unlimited>
+    <KeitetsuTweaks_CleanAround>Vorher putzen</KeitetsuTweaks_CleanAround>
+    <KeitetsuTweaks_CleanAround_Desc>Kolonisten putzen rund um diese Werkbank, bevor sie an ihren Aufträgen arbeiten.</KeitetsuTweaks_CleanAround_Desc>
+    <KeitetsuTweaks_UnloadItem>Ins Lager bringen</KeitetsuTweaks_UnloadItem>
+    <KeitetsuTweaks_UnloadItemCancel>Doch nicht ins Lager bringen</KeitetsuTweaks_UnloadItemCancel>
 </LanguageData>

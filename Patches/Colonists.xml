@@ -53,6 +53,20 @@
         </operations>
     </Operation>
 
+    <!-- Pack food sooner: colonists already pack a meal when they are at least 30% fed instead of
+         60%. Comes before "Don't pack food", which wins if both are on. -->
+    <Operation Class="KeitetsuTweaks.PatchOperationTweak">
+        <setting>packFoodSooner</setting>
+        <operations>
+            <li Class="PatchOperationReplace">
+                <xpath>/Defs/ThinkTreeDef[defName="Humanlike"]//li[@Class="ThinkNode_ConditionalNeedPercentageAbove"][need="Food"][subNodes/li[@Class="JobGiver_PackFood"]]/threshold</xpath>
+                <value>
+                    <threshold>0.3</threshold>
+                </value>
+            </li>
+        </operations>
+    </Operation>
+
     <!-- Don't pack food: colonists no longer stuff meals into their inventory. The think tree
          only packs food while the food need is above the threshold, which can't exceed 100%. -->
     <Operation Class="KeitetsuTweaks.PatchOperationTweak">
