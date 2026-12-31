@@ -82,6 +82,25 @@ room role, which do nothing while their tweak is off.
 4. Add `KeitetsuTweaks_<field>` and `KeitetsuTweaks_<field>_Desc` to `Languages/English/` and
    `Languages/German (Deutsch)/`.
 
+## Test maps
+
+Debug builds contain a test map for nearly every tweak (`Source/Testing/`); release builds don't. Build
+with `dotnet build -c Debug`, copy the mod as below, turn on development mode and start "Dev
+quicktest" from the main menu. Then open the debug actions menu and choose **Test maps** under
+*Keitetsu's Tweaks*.
+
+Each scene clears the middle of the map, builds what it needs and says what to look for. A small
+window shows what was seen and starts the scene again with the tweak on or off. The scenes change the
+settings only in memory. Tweaks that need a restart can't be switched there: turn them on
+in the mod settings first.
+
+`RimWorld -quicktest -tweaktests` runs all scenes unattended, with the tweak on and off, writes
+`TweakTests.txt` to the save data folder and quits. `-tweaktests=clean,romance` runs only the scenes
+with one of these words in their name.
+
+A new tweak gets a scene in the list of its group. With the tweak off, the scene has to
+show the vanilla behavior, otherwise it proves nothing.
+
 ## Building
 
 Requires the [.NET SDK](https://dotnet.microsoft.com/download) (10 or newer). Game references

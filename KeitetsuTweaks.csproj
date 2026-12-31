@@ -21,6 +21,11 @@
         <DebugType>none</DebugType>
     </PropertyGroup>
 
+    <!-- The test maps (Source/Testing) are only in Debug builds, never in the released mod. -->
+    <ItemGroup Condition="'$(Configuration)' != 'Debug'">
+        <Compile Remove="Source/Testing/**" />
+    </ItemGroup>
+
     <!-- Reference assemblies only, so the project builds outside the RimWorld install. -->
     <ItemGroup>
         <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.*" ExcludeAssets="runtime" />
