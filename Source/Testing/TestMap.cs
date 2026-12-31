@@ -42,7 +42,7 @@ namespace KeitetsuTweaks.Testing
             return ownSettings != null ? ownSettings[field] : field.GetValue(Settings);
         }
 
-        [DebugAction("Keitetsu's Tweaks", "Test maps", allowedGameStates = AllowedGameStates.PlayingOnMap)]
+        [DebugAction("keitetsu's Tweaks", "Test maps", allowedGameStates = AllowedGameStates.PlayingOnMap)]
         private static List<DebugActionNode> TestMaps() => Scene.All.Select(scene =>
             new DebugActionNode(scene.group + ": " + scene.Name, DebugActionType.Action, () => Start(scene, true))).ToList();
 

@@ -1,9 +1,9 @@
-# Keitetsu's Tweaks
+# keitetsu's Tweaks
 
 A RimWorld 1.7 mod that bundles small gameplay tweaks from many different mods into one
 personal mod. Requires [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077).
 Every tweak is off by default and is switched on or adjusted under
-**Options → Mod settings → Keitetsu's Tweaks**. Options marked with * take
+**Options → Mod settings → keitetsu's Tweaks**. Options marked with * take
 effect after a restart, the others immediately. The sections are grouped into tabs (Colony,
 People, Behavior, World, DLCs); DLC sections only show up when the DLC is active.
 
@@ -87,7 +87,7 @@ room role, which do nothing while their tweak is off.
 Debug builds contain a test map for nearly every tweak (`Source/Testing/`); release builds don't. Build
 with `dotnet build -c Debug`, copy the mod as below, turn on development mode and start "Dev
 quicktest" from the main menu. Then open the debug actions menu and choose **Test maps** under
-*Keitetsu's Tweaks*.
+*keitetsu's Tweaks*.
 
 Each scene clears the middle of the map, builds what it needs and says what to look for. A small
 window shows what was seen and starts the scene again with the tweak on or off. The scenes change the
